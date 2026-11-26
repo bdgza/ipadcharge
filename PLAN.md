@@ -1,0 +1,31 @@
+# Milestones
+
+- [x] Initialize a local Git repository and inspect the existing Xcode and legacy SDK.
+- [x] Implement read-only status, version, help, JSON, hardware info and interruptible watch.
+- [x] Test the decoder and CLI on macOS using observed properties and malformed or missing values.
+- [x] Cross-compile the device executable and inspect the Mach-O startup path.
+- [x] Deploy over USB with approval, sign with ldid and run on iPad3,5.
+- [x] Compare near-simultaneous readings with device ioreg and coconutBattery. Record units, signs, missing fields, timestamp behavior and discrepancies.
+- [x] Implement and run read-only assertions and probe commands after the monitoring comparison. Check service matching, resolve each symbol at runtime and record the status-query result independently of hardware support.
+- [x] Record the physical results and propose a supervised feasibility test in RESEARCH.md.
+- [x] Add simultaneous percentage readings, snapshot age, both IOPS queries and CSV watch output to the local 0.2.0 build.
+- [x] Compare the status bar, coconutBattery and the iOS battery domain with a timestamped charging series. Document the persistent nested SoC discrepancy.
+- [x] Clean-build and inspect 0.2.0, pass 11 host tests and replay all 41 captured rows.
+- [x] Deploy and sign 0.2.0 with approval. Run all CLI commands and verify both native percentage paths against the system and registry.
+- [x] Prepare 0.3.0 with display selection, independent raw trend, schema 2, snapshot sequence and agreement differences.
+- [x] Build the separate fixed-type lifecycle bench and document independent observation, four cases, abort criteria and remaining uncertainties.
+- [x] Clean-build, inspect ARM startup and run the complete host suite for 0.3.0.
+- [x] Recover and checksum the five-minute unplug log. Verify negative current, falling raw capacity, advancing driver time, power flags and both IOPS readings during discharge.
+- [x] Sign and deploy 0.3.0 while retaining signed 0.2.0 on both hosts. Validate every CLI command and schema 2 on the iPad.
+- [x] Document the paired capacity estimate revision after reconnect and collect ordinary charging data through 22%.
+- [x] Check ordinary charging at moderate charge. At 61% the iOS battery domain matched the reported ratio and current was +769 mA.
+- [x] Preserve 0.3.0 outside the build tree and host-check the temporary feasibility bench.
+- [x] Obtain study approval and independently observe explicit release, 30-second expiry, disposable owner termination and foreground SSH loss. Preserve per-owner records for all four trials.
+- [x] Verify timeout and owner cleanup on this target for the fixed idle-sleep assertion.
+- [x] Run one supervised ChargeInhibit trial with software telemetry and operator observations. Verify release and recovery. Electrical corroboration remains open.
+- [x] Host-test the configurable 45% / 65% hysteresis controller with simulated 30-second polling.
+- [ ] Resolve the observed client release delay and review failure handling before seeking approval for device automation.
+
+- [x] Build and install the ARMv7 UIKit application, shared preferences, control CLI and independent controller.
+- [x] Verify both orientations, GUI activation, background control, deadband, lower-threshold release, corrected bench wait and final restoration.
+- [ ] Validate lease renewal and launchd integration before considering a longer or persistent session.

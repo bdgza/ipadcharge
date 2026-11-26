@@ -1,0 +1,15 @@
+schema_version,read_time_unix_s,driver_update_time_raw,driver_snapshot_age_s,battery_data_soc_percent,raw_capacity_percent,reported_capacity_percent,absolute_capacity_raw,raw_current_capacity_mah,raw_max_capacity_mah,current_capacity_mah,max_capacity_mah,iops_remaining_percent,iops_internal_percent,charge_percent,iops_return_code,iops_minus_reported_pp,display_minus_raw_pp,health_percent,temperature_c,voltage_mv,instant_current_ma,is_charging,external_connected,external_charge_capable,fully_charged,snapshot_sequence,charge_source
+2,1795696081,1795696075,6,18,20.7262291,21,2438,1661,8014,1701,8100,21,21,21,0,0,0.2737709009,70.06920415,31.9,3865,727,true,true,true,false,first,IOPSGetPercentRemaining
+2,1795696083,1795696075,8,18,20.7262291,21,2438,1661,8014,1701,8100,21,21,21,0,0,0.2737709009,70.06920415,31.9,3865,727,true,true,true,false,repeated,IOPSGetPercentRemaining
+2,1795696085,1795696075,10,18,20.7262291,21,2438,1661,8014,1701,8100,21,21,21,0,0,0.2737709009,70.06920415,31.9,3865,727,true,true,true,false,repeated,IOPSGetPercentRemaining
+2,1795696087,1795696075,12,18,20.7262291,21,2438,1661,8014,1701,8100,21,21,21,0,0,0.2737709009,70.06920415,31.9,3865,727,true,true,true,false,repeated,IOPSGetPercentRemaining
+2,1795696089,1795696075,14,18,20.7262291,21,2438,1661,8014,1701,8100,21,21,21,0,0,0.2737709009,70.06920415,31.9,3865,727,true,true,true,false,repeated,IOPSGetPercentRemaining
+2,1795696091,1795696075,16,18,20.7262291,21,2438,1661,8014,1701,8100,21,21,21,0,0,0.2737709009,70.06920415,31.9,3865,727,true,true,true,false,repeated,IOPSGetPercentRemaining
+2,1795696093,1795696075,18,18,20.7262291,21,2438,1661,8014,1701,8100,21,21,21,0,0,0.2737709009,70.06920415,31.9,3865,727,true,true,true,false,repeated,IOPSGetPercentRemaining
+2,1795696095,1795696095,0,18,20.77614175,21,2442,1665,8014,1701,8100,21,21,21,0,0,0.2238582481,70.06920415,31.9,3865,774,true,true,true,false,advanced,IOPSGetPercentRemaining
+2,1795696097,1795696095,2,18,20.77614175,21,2442,1665,8014,1701,8100,21,21,21,0,0,0.2238582481,70.06920415,31.9,3865,774,true,true,true,false,repeated,IOPSGetPercentRemaining
+2,1795696099,1795696095,4,18,20.77614175,21,2442,1665,8014,1701,8100,21,21,21,0,0,0.2238582481,70.06920415,31.9,3865,774,true,true,true,false,repeated,IOPSGetPercentRemaining
+2,1795696102,1795696095,7,18,20.77614175,21,2442,1665,8014,1701,8100,21,21,21,0,0,0.2238582481,70.06920415,31.9,3865,774,true,true,true,false,repeated,IOPSGetPercentRemaining
+2,1795696104,1795696095,9,18,20.77614175,21,2442,1665,8014,1701,8100,21,21,21,0,0,0.2238582481,70.06920415,31.9,3865,774,true,true,true,false,repeated,IOPSGetPercentRemaining
+2,1795696106,1795696095,11,18,20.77614175,21,2442,1665,8014,1701,8100,21,21,21,0,0,0.2238582481,70.06920415,31.9,3865,774,true,true,true,false,repeated,IOPSGetPercentRemaining
+2,1795696108,1795696095,13,18,20.77614175,21,2442,1665,8014,1701,8100,21,21,21,0,0,0.2238582481,70.06920415,31.9,3865,774,true,true,true,false,repeated,IOPSGetPercentRemaining

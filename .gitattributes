@@ -1,0 +1,3 @@
+# Retain captured CSV bytes and accept their original CRLF endings.
+measurements/*.csv -text whitespace=cr-at-eol
+measurements/**/*.csv -text whitespace=cr-at-eol

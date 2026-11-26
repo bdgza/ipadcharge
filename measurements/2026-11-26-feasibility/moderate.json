@@ -1,0 +1,14 @@
+{
+  "UpdateTime": 1795702396,
+  "AppleRawCurrentCapacity": 4939,
+  "AppleRawMaxCapacity": 8122,
+  "CurrentCapacity": 5002,
+  "MaxCapacity": 8200,
+  "ExternalConnected": true,
+  "IsCharging": true,
+  "InstantAmperage": 769,
+  "Temperature": 2850,
+  "Voltage": 4016,
+  "time": 1795702412,
+  "ios_percent": "61"
+}

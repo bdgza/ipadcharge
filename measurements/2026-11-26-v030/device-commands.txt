@@ -1,0 +1,79 @@
+iPadCharge 0.2.0
+3592408256 69808 ipadcharge-0.2.0.signed
+iPadCharge 0.3.0
+{"schema_version":2,"read_time_unix_s":1795696065,"driver_update_time_raw":1795696054,"driver_snapshot_age_s":11,"battery_data_soc_percent":18,"raw_capacity_percent":20.66383828,"reported_capacity_percent":21,"absolute_capacity_raw":2434,"raw_current_capacity_mah":1656,"raw_max_capacity_mah":8014,"current_capacity_mah":1701,"max_capacity_mah":8100,"iops_remaining_percent":21,"iops_internal_percent":21,"charge_percent":21,"iops_return_code":0,"iops_minus_reported_pp":0,"display_minus_raw_pp":0.336161717,"health_percent":70.06920415,"temperature_c":31.9,"voltage_mv":3863,"instant_current_ma":763,"is_charging":true,"external_connected":true,"external_charge_capable":true,"fully_charged":false,"snapshot_sequence":"single","charge_source":"IOPSGetPercentRemaining"}
+iPadCharge 0.3.0
+Usage: ipadcharge --help | --version | status [--json] | info | assertions | probe | watch [--interval SECONDS] [--csv]
+Watch interval: 1 to 86400 seconds (default 30). Ctrl+C stops watching.
+iPadCharge 0.3.0
+Battery display charge     21.0%
+Display source             IOPSGetPercentRemaining
+Raw charge trend           20.664%
+Read time (Unix seconds)   1795696065
+Driver UpdateTime (raw)    1795696054
+Driver snapshot age        11 s
+Driver snapshot sequence   single
+Legacy nested SoC          18%
+Reported capacity ratio    21.000%
+AbsoluteCapacity (raw)     2434
+IOPS percent remaining     21%
+IOPS internal source       21.000%
+IOPS minus reported        +0.000 pp
+Display minus raw          +0.336 pp
+Battery health (estimate)  70.1%
+Battery temperature        31.90 °C
+Battery voltage            3.863 V
+Instant battery current    +763 mA
+Charging                   Yes
+External power connected   Yes
+External charge capable    Yes
+Fully charged              No
+iPadCharge 0.3.0
+IORegistry class           AppleARMPMUCharger
+Device model               iPad3,5
+Driver bundle identifier   com.apple.driver.AppleARMPlatform
+Design capacity            11560 mAh
+Reported max capacity      8100 mAh
+Raw max capacity           8014 mAh
+Reported current capacity  1701 mAh
+Raw current capacity       1656 mAh
+Battery health (estimate)  70.1%
+Cycle count                467
+Charge rate limit index    0
+Charger configuration      3150
+Adapter power rating       7 W
+Adapter voltage rating     Unavailable
+Adapter current rating     Unavailable
+AppleARMPMUCharger  service available
+IOPMPowerSource  service available
+IOPMCopyAssertionsStatus  symbol available
+IOPMAssertionCreateWithName  symbol available
+IOPMAssertionRelease  symbol available
+IOPSGetPercentRemaining  symbol available
+IOPSCopyPowerSourcesInfo  symbol available
+IOPSCopyPowerSourcesList  symbol available
+IOPSGetPowerSourceDescription  symbol available
+ChargeInhibit  identifier recognized by status query
+DisableInflow  identifier recognized by status query
+Functional hardware support for ChargeInhibit and DisableInflow: unknown
+System-wide assertion levels (20 types)
+DisplayWake  0
+PreventDiskIdle  0
+ChargeInhibit  0
+InteractivePushServiceTask  0
+DisableInflow  0
+CPUBoundAssertion  0
+EnableIdleSleep  1
+PreventSystemSleep  0
+ExternalMedia  0
+SystemIsActive  0
+ApplePushServiceTask  0
+UserIsActive  0
+PreventUserIdleDisplaySleep  0
+PreventUserIdleSystemSleep  1
+BackgroundTask  0
+InternalPreventSleep  0
+NetworkClientActive  0
+AwakeOnReservePower  0
+DisableLowPowerBatteryWarnings  0
+InternalPreventDisplaySleep  0

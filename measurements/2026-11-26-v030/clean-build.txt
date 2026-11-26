@@ -1,0 +1,8 @@
+mkdir -p build
+xcrun tapi archive --extract armv7 "/Users/bdegroot/Developer/SDKs/iPhoneOS10.3.sdk/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation.tbd" -o build/CoreFoundation.tbd
+xcrun tapi archive --extract armv7 "/Users/bdegroot/Developer/SDKs/iPhoneOS10.3.sdk/System/Library/Frameworks/IOKit.framework/IOKit.tbd" -o build/IOKit.tbd
+xcrun tapi archive --extract armv7 "/Users/bdegroot/Developer/SDKs/iPhoneOS10.3.sdk/usr/lib/libSystem.tbd" -o build/libSystem.tbd
+xcrun --sdk iphoneos clang -std=c11 -Wall -Wextra -Wshadow -Wstrict-prototypes -Iinclude -O2 -arch armv7 -marm -miphoneos-version-min=10.0 -isysroot "/Users/bdegroot/Developer/SDKs/iPhoneOS10.3.sdk" -Wl,-segalign,4000 src/main.c src/battery.c src/output.c src/assertions.c src/power_sources.c src/registry.c build/CoreFoundation.tbd build/IOKit.tbd -Lbuild -o build/ipadcharge
+xcrun --sdk iphoneos clang -std=c11 -Wall -Wextra -Wshadow -Wstrict-prototypes -Iinclude -O2 -arch armv7 -marm -miphoneos-version-min=10.0 -isysroot "/Users/bdegroot/Developer/SDKs/iPhoneOS10.3.sdk" -Wl,-segalign,4000 experiments/lifecycle.c build/CoreFoundation.tbd -Lbuild -o build/lifecycle
+build/ipadcharge: Mach-O executable arm_v7
+build/lifecycle:  Mach-O executable arm_v7

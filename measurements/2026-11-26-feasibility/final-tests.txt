@@ -1,0 +1,22 @@
+xcrun --sdk macosx clang -std=c11 -Wall -Wextra -Wshadow -Wstrict-prototypes -Iinclude -O2 src/main.c src/battery.c src/output.c src/assertions.c src/power_sources.c tests/fixture_reader.c -Wl,-export_dynamic -framework CoreFoundation -o build/fixture-cli
+python3 -m unittest discover -s tests -v
+test_capacity_sources (test_cli.BatteryCLI) ... ok
+test_direct_iops_success_and_failure (test_cli.BatteryCLI) ... ok
+test_disagreement_and_snapshot_age (test_cli.BatteryCLI) ... ok
+test_discharge_and_driver_timestamp (test_cli.BatteryCLI) ... ok
+test_iops_internal_description (test_cli.BatteryCLI) ... ok
+test_missing_and_invalid (test_cli.BatteryCLI) ... ok
+test_partial_iops_and_constant_display (test_cli.BatteryCLI) ... ok
+test_read_only_info_and_privacy (test_cli.BatteryCLI) ... ok
+test_sample (test_cli.BatteryCLI) ... ok
+test_usage_and_service_errors (test_cli.BatteryCLI) ... ok
+test_watch_csv (test_cli.BatteryCLI) ... ok
+test_watch_interrupt (test_cli.BatteryCLI) ... ok
+test_boundaries_and_deadband (test_simulation.ThresholdSimulation) ... ok
+test_invalid_or_disconnected_releases (test_simulation.ThresholdSimulation) ... ok
+test_invalid_settings (test_simulation.ThresholdSimulation) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.423s
+
+OK

@@ -1,0 +1,17 @@
+host=1795696355 owner Master running (pid=62101)
+host=1795696355 observer Master running (pid=62098)
+host=1795696355 pid=1948 token=1795696355
+host=1795696355 owner observer arguments: -o 1948 1795696355
+host=1795696355 observer time=1795696355 query=0x00000000 absent owner=alive
+host=1795696356 observer time=1795696356 query=0x00000000 absent owner=alive
+host=1795696357 observer time=1795696357 query=0x00000000 absent owner=alive
+host=1795696358 observer time=1795696358 query=0x00000000 absent owner=alive
+host=1795696359 observer time=1795696359 query=0x00000000 absent owner=alive
+host=1795696360 owner time=1795696360 create=0x00000000 id=36950
+host=1795696360 observer time=1795696360 query=0x00000000 level=255 active owner=alive
+host=1795696361 observer time=1795696361 query=0x00000000 level=255 active owner=alive
+host=1795696362 observer time=1795696362 query=0x00000000 level=255 active owner=alive
+host=1795696363 death event=1795696363 verified_command=/var/root/ipadcharge-validation.9bw4Qq/lifecycle -t
+host=1795696364 observer time=1795696364 query=0x00000000 absent owner=gone
+host=1795696364 ssh_exit=255 created=1795696360 first_active=1795696360 first_absent=1795696364 absent_while_owner_alive=False
+host=1795696364 PASS

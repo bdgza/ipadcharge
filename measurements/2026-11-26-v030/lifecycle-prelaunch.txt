@@ -1,0 +1,5 @@
+host=1795696093 owner Master running (pid=62101)
+host=1795696093 observer Master running (pid=62098)
+host=1795696097 STOP owner did not publish PID and token
+host=1795696097 halted: owner did not publish PID and token
+host=1795696157 final check unavailable: Command '['ssh', '-S', '/private/tmp/ipadcharge-validation.Yi6WfJuK/owner', '-o', 'BatchMode=yes', '-o', 'StrictHostKeyChecking=yes', '-o', 'ConnectTimeout=4', '-p', '2222', '-tt', 'root@127.0.0.1', 'exec /var/root/ipadcharge-validation.9bw4Qq/lifecycle -r > /var/root/ipadcharge-validation.9bw4Qq/release.owner 2>&1']' timed out after 60 seconds

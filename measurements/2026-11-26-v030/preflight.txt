@@ -1,0 +1,4 @@
+time=1795696079 query=0x00000000 absent
+sh -c set -e; test -x /var/root/ipadcharge-validation.9bw4Qq/lifecycle; /var/root/ipadcharge-validation.9bw4Qq/lifecycle -o 1 1; ps -ww -p $$ -o command=; command -v sqlite3 || true; cksum /var/root/ipadcharge-validation.9bw4Qq/ipadcharge-0.2.0.signed /var/root/ipadcharge
+3592408256 69808 /var/root/ipadcharge-validation.9bw4Qq/ipadcharge-0.2.0.signed
+1733122481 69808 /var/root/ipadcharge

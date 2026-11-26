@@ -1,0 +1,109 @@
+host=1795702895 owner Master running (pid=65120)
+host=1795702895 observer Master running (pid=65117)
+host=1795702896 pid=2145 token=1795702895
+host=1795702896 owner observer arguments: -o 2145 1795702895
+host=1795702896 observer time=1795702895 query=0x00000000 absent owner=alive
+host=1795702897 observer time=1795702896 query=0x00000000 absent owner=alive
+host=1795702898 observer time=1795702897 query=0x00000000 absent owner=alive
+host=1795702899 observer time=1795702898 query=0x00000000 absent owner=alive
+host=1795702900 observer time=1795702899 query=0x00000000 absent owner=alive
+host=1795702901 owner time=1795702900 create=0x00000000 id=37659
+host=1795702901 observer time=1795702900 query=0x00000000 level=255 active owner=alive
+host=1795702902 observer time=1795702901 query=0x00000000 level=255 active owner=alive
+host=1795702903 observer time=1795702902 query=0x00000000 level=255 active owner=alive
+host=1795702904 observer time=1795702903 query=0x00000000 level=255 active owner=alive
+host=1795702905 observer time=1795702904 query=0x00000000 level=255 active owner=alive
+host=1795702906 observer time=1795702906 query=0x00000000 level=255 active owner=alive
+host=1795702907 observer time=1795702907 query=0x00000000 level=255 active owner=alive
+host=1795702908 observer time=1795702908 query=0x00000000 level=255 active owner=alive
+host=1795702909 observer time=1795702909 query=0x00000000 level=255 active owner=alive
+host=1795702911 observer time=1795702910 query=0x00000000 level=255 active owner=alive
+host=1795702912 observer time=1795702911 query=0x00000000 level=255 active owner=alive
+host=1795702913 observer time=1795702912 query=0x00000000 level=255 active owner=alive
+host=1795702914 observer time=1795702913 query=0x00000000 level=255 active owner=alive
+host=1795702915 observer time=1795702914 query=0x00000000 level=255 active owner=alive
+host=1795702916 observer time=1795702915 query=0x00000000 level=255 active owner=alive
+host=1795702917 observer time=1795702916 query=0x00000000 level=255 active owner=alive
+host=1795702918 observer time=1795702917 query=0x00000000 level=255 active owner=alive
+host=1795702919 observer time=1795702918 query=0x00000000 level=255 active owner=alive
+host=1795702920 observer time=1795702919 query=0x00000000 level=255 active owner=alive
+host=1795702921 observer time=1795702920 query=0x00000000 level=255 active owner=alive
+host=1795702922 observer time=1795702921 query=0x00000000 level=255 active owner=alive
+host=1795702923 observer time=1795702922 query=0x00000000 level=255 active owner=alive
+host=1795702924 observer time=1795702923 query=0x00000000 level=255 active owner=alive
+host=1795702925 observer time=1795702925 query=0x00000000 level=255 active owner=alive
+host=1795702926 observer time=1795702926 query=0x00000000 level=255 active owner=alive
+host=1795702927 observer time=1795702927 query=0x00000000 level=255 active owner=alive
+host=1795702928 observer time=1795702928 query=0x00000000 level=255 active owner=alive
+host=1795702930 observer time=1795702929 query=0x00000000 level=255 active owner=alive
+host=1795702931 observer time=1795702930 query=0x00000000 level=255 active owner=alive
+host=1795702932 observer time=1795702931 query=0x00000000 level=255 active owner=alive
+host=1795702933 observer time=1795702932 query=0x00000000 level=255 active owner=alive
+host=1795702934 observer time=1795702933 query=0x00000000 level=255 active owner=alive
+host=1795702935 observer time=1795702934 query=0x00000000 level=255 active owner=alive
+host=1795702936 observer time=1795702935 query=0x00000000 level=255 active owner=alive
+host=1795702937 observer time=1795702936 query=0x00000000 level=255 active owner=alive
+host=1795702938 observer time=1795702937 query=0x00000000 level=255 active owner=alive
+host=1795702939 observer time=1795702938 query=0x00000000 level=255 active owner=alive
+host=1795702940 observer time=1795702939 query=0x00000000 level=255 active owner=alive
+host=1795702941 observer time=1795702940 query=0x00000000 level=255 active owner=alive
+host=1795702942 observer time=1795702941 query=0x00000000 level=255 active owner=alive
+host=1795702943 observer time=1795702942 query=0x00000000 level=255 active owner=alive
+host=1795702944 observer time=1795702944 query=0x00000000 level=255 active owner=alive
+host=1795702945 observer time=1795702945 query=0x00000000 level=255 active owner=alive
+host=1795702946 observer time=1795702946 query=0x00000000 level=255 active owner=alive
+host=1795702947 observer time=1795702947 query=0x00000000 level=255 active owner=alive
+host=1795702948 observer time=1795702948 query=0x00000000 level=255 active owner=alive
+host=1795702950 observer time=1795702949 query=0x00000000 level=255 active owner=alive
+host=1795702951 observer time=1795702950 query=0x00000000 level=255 active owner=alive
+host=1795702952 observer time=1795702951 query=0x00000000 level=255 active owner=alive
+host=1795702953 observer time=1795702952 query=0x00000000 level=255 active owner=alive
+host=1795702954 observer time=1795702953 query=0x00000000 level=255 active owner=alive
+host=1795702955 observer time=1795702954 query=0x00000000 level=255 active owner=alive
+host=1795702956 observer time=1795702955 query=0x00000000 level=255 active owner=alive
+host=1795702957 observer time=1795702956 query=0x00000000 level=255 active owner=alive
+host=1795702958 observer time=1795702957 query=0x00000000 level=255 active owner=alive
+host=1795702959 observer time=1795702958 query=0x00000000 level=255 active owner=alive
+host=1795702960 observer time=1795702959 query=0x00000000 level=255 active owner=alive
+host=1795702961 observer time=1795702960 query=0x00000000 level=255 active owner=alive
+host=1795702962 observer time=1795702961 query=0x00000000 level=255 active owner=alive
+host=1795702963 observer time=1795702963 query=0x00000000 level=255 active owner=alive
+host=1795702964 observer time=1795702964 query=0x00000000 level=255 active owner=alive
+host=1795702965 observer time=1795702965 query=0x00000000 level=255 active owner=alive
+host=1795702966 observer time=1795702966 query=0x00000000 level=255 active owner=alive
+host=1795702968 observer time=1795702967 query=0x00000000 level=255 active owner=alive
+host=1795702969 observer time=1795702968 query=0x00000000 level=255 active owner=alive
+host=1795702970 observer time=1795702969 query=0x00000000 level=255 active owner=alive
+host=1795702971 observer time=1795702970 query=0x00000000 level=255 active owner=alive
+host=1795702972 observer time=1795702971 query=0x00000000 level=255 active owner=alive
+host=1795702973 observer time=1795702972 query=0x00000000 level=255 active owner=alive
+host=1795702974 observer time=1795702973 query=0x00000000 level=255 active owner=alive
+host=1795702975 observer time=1795702974 query=0x00000000 level=255 active owner=alive
+host=1795702976 observer time=1795702975 query=0x00000000 level=255 active owner=alive
+host=1795702977 observer time=1795702976 query=0x00000000 level=255 active owner=alive
+host=1795702978 observer time=1795702977 query=0x00000000 level=255 active owner=alive
+host=1795702979 observer time=1795702978 query=0x00000000 level=255 active owner=alive
+host=1795702980 observer time=1795702979 query=0x00000000 level=255 active owner=alive
+host=1795702981 observer time=1795702980 query=0x00000000 level=255 active owner=alive
+host=1795702982 observer time=1795702982 query=0x00000000 level=255 active owner=alive
+host=1795702983 observer time=1795702983 query=0x00000000 level=255 active owner=alive
+host=1795702984 observer time=1795702984 query=0x00000000 level=255 active owner=alive
+host=1795702985 observer time=1795702985 query=0x00000000 level=255 active owner=alive
+host=1795702986 observer time=1795702986 query=0x00000000 level=255 active owner=alive
+host=1795702988 observer time=1795702987 query=0x00000000 level=255 active owner=alive
+host=1795702989 observer time=1795702988 query=0x00000000 level=255 active owner=alive
+host=1795702990 observer time=1795702989 query=0x00000000 level=255 active owner=alive
+host=1795702991 observer time=1795702990 query=0x00000000 level=255 active owner=alive
+host=1795702992 observer time=1795702991 query=0x00000000 level=255 active owner=alive
+host=1795702993 observer time=1795702992 query=0x00000000 level=255 active owner=alive
+host=1795702994 observer time=1795702993 query=0x00000000 level=255 active owner=alive
+host=1795702995 observer time=1795702994 query=0x00000000 level=255 active owner=alive
+host=1795702996 observer time=1795702995 query=0x00000000 level=255 active owner=alive
+host=1795702997 observer time=1795702996 query=0x00000000 level=255 active owner=alive
+host=1795702997 STOP assertion active beyond timeout allowance
+host=1795702997 halted: assertion active beyond timeout allowance
+host=1795702997 bounded owner finished, ssh_exit=255
+host=1795702997 observer arguments: -o 2145 1795702895
+time=1795702900 create=0x00000000 id=37659
+time=1795702996 release=0x00000000 signal=1
+host=1795702997 final observer time=1795702996 query=0x00000000 absent

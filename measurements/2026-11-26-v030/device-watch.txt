@@ -1,0 +1,97 @@
+iPadCharge 0.3.0
+Battery display charge     22.0%
+Display source             IOPSGetPercentRemaining
+Raw charge trend           21.325%
+Read time (Unix seconds)   1795696311
+Driver UpdateTime (raw)    1795696299
+Driver snapshot age        12 s
+Driver snapshot sequence   first
+Legacy nested SoC          18%
+Reported capacity ratio    22.000%
+AbsoluteCapacity (raw)     2486
+IOPS percent remaining     22%
+IOPS internal source       22.000%
+IOPS minus reported        +0.000 pp
+Display minus raw          +0.675 pp
+Battery health (estimate)  70.1%
+Battery temperature        31.90 °C
+Battery voltage            3.867 V
+Instant battery current    +775 mA
+Charging                   Yes
+External power connected   Yes
+External charge capable    Yes
+Fully charged              No
+default_watch_exit=0
+iPadCharge 0.3.0
+Battery display charge     22.0%
+Display source             IOPSGetPercentRemaining
+Raw charge trend           21.325%
+Read time (Unix seconds)   1795696312
+Driver UpdateTime (raw)    1795696299
+Driver snapshot age        13 s
+Driver snapshot sequence   first
+Legacy nested SoC          18%
+Reported capacity ratio    22.000%
+AbsoluteCapacity (raw)     2486
+IOPS percent remaining     22%
+IOPS internal source       22.000%
+IOPS minus reported        +0.000 pp
+Display minus raw          +0.675 pp
+Battery health (estimate)  70.1%
+Battery temperature        31.90 °C
+Battery voltage            3.867 V
+Instant battery current    +775 mA
+Charging                   Yes
+External power connected   Yes
+External charge capable    Yes
+Fully charged              No
+
+iPadCharge 0.3.0
+Battery display charge     22.0%
+Display source             IOPSGetPercentRemaining
+Raw charge trend           21.325%
+Read time (Unix seconds)   1795696313
+Driver UpdateTime (raw)    1795696299
+Driver snapshot age        14 s
+Driver snapshot sequence   repeated
+Legacy nested SoC          18%
+Reported capacity ratio    22.000%
+AbsoluteCapacity (raw)     2486
+IOPS percent remaining     22%
+IOPS internal source       22.000%
+IOPS minus reported        +0.000 pp
+Display minus raw          +0.675 pp
+Battery health (estimate)  70.1%
+Battery temperature        31.90 °C
+Battery voltage            3.867 V
+Instant battery current    +775 mA
+Charging                   Yes
+External power connected   Yes
+External charge capable    Yes
+Fully charged              No
+
+iPadCharge 0.3.0
+Battery display charge     22.0%
+Display source             IOPSGetPercentRemaining
+Raw charge trend           21.325%
+Read time (Unix seconds)   1795696314
+Driver UpdateTime (raw)    1795696299
+Driver snapshot age        15 s
+Driver snapshot sequence   repeated
+Legacy nested SoC          18%
+Reported capacity ratio    22.000%
+AbsoluteCapacity (raw)     2486
+IOPS percent remaining     22%
+IOPS internal source       22.000%
+IOPS minus reported        +0.000 pp
+Display minus raw          +0.675 pp
+Battery health (estimate)  70.1%
+Battery temperature        31.90 °C
+Battery voltage            3.867 V
+Instant battery current    +775 mA
+Charging                   Yes
+External power connected   Yes
+External charge capable    Yes
+Fully charged              No
+interval_watch_exit=0
+invalid_interval_exit=2

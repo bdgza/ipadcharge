@@ -1,0 +1,7 @@
+args=[] exit=2
+args=['-t'] exit=2
+args=['-o', '0', '1'] exit=2
+args=['-r', 'extra'] exit=2
+args=['ChargeInhibit'] exit=2
+feasibility has expected fixed type ChargeInhibit
+lifecycle has expected fixed type PreventUserIdleSystemSleep

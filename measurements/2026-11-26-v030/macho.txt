@@ -1,0 +1,344 @@
+file build/ipadcharge
+build/ipadcharge: Mach-O executable arm_v7
+xcrun otool -hv -l -L build/ipadcharge
+build/ipadcharge:
+Mach header
+      magic  cputype cpusubtype  caps    filetype ncmds sizeofcmds      flags
+   MH_MAGIC      ARM         V7  0x00     EXECUTE    18       1240   NOUNDEFS DYLDLINK TWOLEVEL PIE
+Load command 0
+      cmd LC_SEGMENT
+  cmdsize 56
+  segname __PAGEZERO
+   vmaddr 0x00000000
+   vmsize 0x00004000
+  fileoff 0
+ filesize 0
+  maxprot ---
+ initprot ---
+   nsects 0
+    flags (none)
+Load command 1
+      cmd LC_SEGMENT
+  cmdsize 328
+  segname __TEXT
+   vmaddr 0x00004000
+   vmsize 0x0000c000
+  fileoff 0
+ filesize 49152
+  maxprot r-x
+ initprot r-x
+   nsects 4
+    flags (none)
+Section
+  sectname __text
+   segname __TEXT
+      addr 0x00008000
+      size 0x000036c0
+    offset 16384
+     align 2^3 (8)
+    reloff 0
+    nreloc 0
+      type S_REGULAR
+attributes PURE_INSTRUCTIONS SOME_INSTRUCTIONS
+ reserved1 0
+ reserved2 0
+Section
+  sectname __picsymbolstub5
+   segname __TEXT
+      addr 0x0000b6c0
+      size 0x000002c0
+    offset 30400
+     align 2^2 (4)
+    reloff 0
+    nreloc 0
+      type S_SYMBOL_STUBS
+attributes PURE_INSTRUCTIONS SOME_INSTRUCTIONS
+ reserved1 0 (index into indirect symbol table)
+ reserved2 16 (size of stubs)
+Section
+  sectname __const
+   segname __TEXT
+      addr 0x0000b980
+      size 0x000000c1
+    offset 31104
+     align 2^0 (1)
+    reloff 0
+    nreloc 0
+      type S_REGULAR
+attributes (none)
+ reserved1 0
+ reserved2 0
+Section
+  sectname __cstring
+   segname __TEXT
+      addr 0x0000ba41
+      size 0x00000b55
+    offset 31297
+     align 2^0 (1)
+    reloff 0
+    nreloc 0
+      type S_CSTRING_LITERALS
+attributes (none)
+ reserved1 0
+ reserved2 0
+Load command 2
+      cmd LC_SEGMENT
+  cmdsize 260
+  segname __DATA
+   vmaddr 0x00010000
+   vmsize 0x00004000
+  fileoff 49152
+ filesize 16384
+  maxprot rw-
+ initprot rw-
+   nsects 3
+    flags (none)
+Section
+  sectname __cfstring
+   segname __DATA
+      addr 0x00010000
+      size 0x00000200
+    offset 49152
+     align 2^2 (4)
+    reloff 0
+    nreloc 0
+      type S_REGULAR
+attributes (none)
+ reserved1 0
+ reserved2 0
+Section
+  sectname __nl_symbol_ptr
+   segname __DATA
+      addr 0x00010200
+      size 0x000000c0
+    offset 49664
+     align 2^2 (4)
+    reloff 0
+    nreloc 0
+      type S_NON_LAZY_SYMBOL_POINTERS
+attributes (none)
+ reserved1 44 (index into indirect symbol table)
+ reserved2 0
+Section
+  sectname __bss
+   segname __DATA
+      addr 0x000102c0
+      size 0x00000004
+    offset 0
+     align 2^2 (4)
+    reloff 0
+    nreloc 0
+      type S_ZEROFILL
+attributes (none)
+ reserved1 0
+ reserved2 0
+Load command 3
+      cmd LC_SEGMENT
+  cmdsize 56
+  segname __LINKEDIT
+   vmaddr 0x00014000
+   vmsize 0x00004000
+  fileoff 65536
+ filesize 3788
+  maxprot r--
+ initprot r--
+   nsects 0
+    flags (none)
+Load command 4
+            cmd LC_DYLD_INFO_ONLY
+        cmdsize 48
+     rebase_off 65536
+    rebase_size 8
+       bind_off 65544
+      bind_size 1152
+  weak_bind_off 0
+ weak_bind_size 0
+  lazy_bind_off 0
+ lazy_bind_size 0
+     export_off 66696
+    export_size 272
+Load command 5
+     cmd LC_SYMTAB
+ cmdsize 24
+  symoff 67072
+   nsyms 70
+  stroff 68280
+ strsize 1044
+Load command 6
+            cmd LC_DYSYMTAB
+        cmdsize 80
+      ilocalsym 0
+      nlocalsym 8
+     iextdefsym 8
+     nextdefsym 13
+      iundefsym 21
+      nundefsym 49
+         tocoff 0
+           ntoc 0
+      modtaboff 0
+        nmodtab 0
+   extrefsymoff 0
+    nextrefsyms 0
+ indirectsymoff 67912
+  nindirectsyms 92
+      extreloff 0
+        nextrel 0
+      locreloff 0
+        nlocrel 0
+Load command 7
+          cmd LC_LOAD_DYLINKER
+      cmdsize 28
+         name /usr/lib/dyld (offset 12)
+Load command 8
+     cmd LC_UUID
+ cmdsize 24
+    uuid EE4D1372-0DD7-3FA2-AF6B-F7498C8589F9
+Load command 9
+      cmd LC_VERSION_MIN_IPHONEOS
+  cmdsize 16
+  version 10.0
+      sdk 10.0
+Load command 10
+      cmd LC_SOURCE_VERSION
+  cmdsize 16
+  version 0.0
+Load command 11
+       cmd LC_MAIN
+   cmdsize 24
+  entryoff 16384
+ stacksize 0
+Load command 12
+          cmd LC_ENCRYPTION_INFO
+      cmdsize 20
+     cryptoff 16384
+    cryptsize 32768
+      cryptid 0
+Load command 13
+          cmd LC_LOAD_DYLIB
+      cmdsize 92
+         name /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation (offset 24)
+   time stamp 2 Thu Jan  1 01:00:02 1970
+      current version 1349.7.0
+compatibility version 150.0.0
+Load command 14
+          cmd LC_LOAD_DYLIB
+      cmdsize 84
+         name /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit (offset 24)
+   time stamp 2 Thu Jan  1 01:00:02 1970
+      current version 275.0.0
+compatibility version 1.0.0
+Load command 15
+          cmd LC_LOAD_DYLIB
+      cmdsize 52
+         name /usr/lib/libSystem.B.dylib (offset 24)
+   time stamp 2 Thu Jan  1 01:00:02 1970
+      current version 1238.60.2
+compatibility version 1.0.0
+Load command 16
+      cmd LC_FUNCTION_STARTS
+  cmdsize 16
+  dataoff 66968
+ datasize 40
+Load command 17
+      cmd LC_DATA_IN_CODE
+  cmdsize 16
+  dataoff 67008
+ datasize 64
+	/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation (compatibility version 150.0.0, current version 1349.7.0)
+	time stamp 2 Thu Jan  1 01:00:02 1970
+	/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit (compatibility version 1.0.0, current version 275.0.0)
+	time stamp 2 Thu Jan  1 01:00:02 1970
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1238.60.2)
+	time stamp 2 Thu Jan  1 01:00:02 1970
+xcrun nm -nm build/ipadcharge
+         (undefined) external _CFArrayGetCount (from CoreFoundation)
+         (undefined) external _CFArrayGetTypeID (from CoreFoundation)
+         (undefined) external _CFArrayGetValueAtIndex (from CoreFoundation)
+         (undefined) external _CFBooleanGetTypeID (from CoreFoundation)
+         (undefined) external _CFBooleanGetValue (from CoreFoundation)
+         (undefined) external _CFDictionaryApplyFunction (from CoreFoundation)
+         (undefined) external _CFDictionaryContainsKey (from CoreFoundation)
+         (undefined) external _CFDictionaryGetCount (from CoreFoundation)
+         (undefined) external _CFDictionaryGetTypeID (from CoreFoundation)
+         (undefined) external _CFDictionaryGetValue (from CoreFoundation)
+         (undefined) external _CFEqual (from CoreFoundation)
+         (undefined) external _CFGetTypeID (from CoreFoundation)
+         (undefined) external _CFNumberGetTypeID (from CoreFoundation)
+         (undefined) external _CFNumberGetValue (from CoreFoundation)
+         (undefined) external _CFNumberIsFloatType (from CoreFoundation)
+         (undefined) external _CFRelease (from CoreFoundation)
+         (undefined) external _CFStringGetCString (from CoreFoundation)
+         (undefined) external _CFStringGetTypeID (from CoreFoundation)
+         (undefined) external _IOObjectGetClass (from IOKit)
+         (undefined) external _IOObjectRelease (from IOKit)
+         (undefined) external _IORegistryEntryCreateCFProperties (from IOKit)
+         (undefined) external _IOServiceGetMatchingService (from IOKit)
+         (undefined) external _IOServiceMatching (from IOKit)
+         (undefined) external ___CFConstantStringClassReference (from CoreFoundation)
+         (undefined) external ___error (from libSystem)
+         (undefined) external ___floatdidf (from libSystem)
+         (undefined) external ___stack_chk_fail (from libSystem)
+         (undefined) external ___stack_chk_guard (from libSystem)
+         (undefined) external ___stderrp (from libSystem)
+         (undefined) external ___stdoutp (from libSystem)
+         (undefined) external _dlsym (from libSystem)
+         (undefined) external _ferror (from libSystem)
+         (undefined) external _fflush (from libSystem)
+         (undefined) external _fprintf (from libSystem)
+         (undefined) external _fputs (from libSystem)
+         (undefined) external _kCFAllocatorDefault (from CoreFoundation)
+         (undefined) external _perror (from libSystem)
+         (undefined) external _printf (from libSystem)
+         (undefined) external _pselect (from libSystem)
+         (undefined) external _putchar (from libSystem)
+         (undefined) external _puts (from libSystem)
+         (undefined) external _sigaction (from libSystem)
+         (undefined) external _sigprocmask (from libSystem)
+         (undefined) external _snprintf (from libSystem)
+         (undefined) external _strlen (from libSystem)
+         (undefined) external _strspn (from libSystem)
+         (undefined) external _strtol (from libSystem)
+         (undefined) external _sysctlbyname (from libSystem)
+         (undefined) external _time (from libSystem)
+00004000 (__TEXT,__text) [referenced dynamically] external __mh_execute_header
+00008000 (__TEXT,__text) external _main
+00008740 (__TEXT,__text) non-external _report
+0000887c (__TEXT,__text) non-external _stop_watch
+00008898 (__TEXT,__text) external _internal_source_percent
+00008ba8 (__TEXT,__text) non-external _integer
+00008c78 (__TEXT,__text) external _decode_battery
+000095b0 (__TEXT,__text) external _show_status
+00009eb8 (__TEXT,__text) external _show_info
+0000a48c (__TEXT,__text) external _show_json
+0000a498 (__TEXT,__text) non-external _machine_sample
+0000adf4 (__TEXT,__text) external _show_csv
+0000ae00 (__TEXT,__text) external _show_assertions
+0000ae64 (__TEXT,__text) non-external _copy_status
+0000af60 (__TEXT,__text) non-external _show_level
+0000b060 (__TEXT,__text) external _show_probe
+0000b31c (__TEXT,__text) external _read_power_sources
+0000b4c4 (__TEXT,__text) external _registry_has_service
+0000b508 (__TEXT,__text) external _read_registry
+0000b980 (__TEXT,__const) non-external _usage
+000102c0 (__DATA,__bss) non-external _stopped
+xcrun otool -tvV -p _main build/ipadcharge | head -20
+build/ipadcharge:
+(__TEXT,__text) section
+_main:
+00008000	e92d40f0	push	{r4, r5, r6, r7, lr}
+00008004	e28d700c	add	r7, sp, #12
+00008008	e92d0d00	push	{r8, r10, r11}
+0000800c	e24dd030	sub	sp, sp, #48
+00008010	e7c2d01f	bfc	sp, #0, #3
+00008014	e3500003	cmp	r0, #3
+00008018	0a000027	beq	0x80bc
+0000801c	e3500002	cmp	r0, #2
+00008020	1a00004d	bne	0x815c
+00008024	e5912004	ldr	r2, [r1, #0x4]
+00008028	e5d23000	ldrb	r3, [r2]
+0000802c	e353002d	cmp	r3, #45
+00008030	1a00004b	bne	0x8164
+00008034	e5d23001	ldrb	r3, [r2, #0x1]
+00008038	e353002d	cmp	r3, #45
+0000803c	05d23002	ldrbeq	r3, [r2, #0x2]
+00008040	03530068	cmpeq	r3, #104

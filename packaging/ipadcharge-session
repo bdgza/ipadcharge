@@ -1,0 +1,29 @@
+#!/bin/sh
+# Manually supervised session, independent of the foreground app and SSH.
+set -eu
+dir=/var/run/ipadcharge
+case "${1-}" in
+start)
+    mkdir -p "$dir"
+    if /usr/local/bin/ipadchargectl status >/dev/null 2>&1; then
+        echo 'Controller already running' >&2; exit 1
+    fi
+    nohup timeout 180 /usr/local/libexec/ipadcharged </dev/null >"$dir/session.log" 2>&1 &
+    pid=$!
+    sleep 2
+    kill -0 "$pid"
+    /usr/local/bin/ipadchargectl status
+    echo "$pid" > "$dir/session.pid"
+    ;;
+stop)
+    /usr/local/bin/ipadchargectl restore
+    if test -r "$dir/session.pid"; then
+        read -r pid < "$dir/session.pid"
+        case "$pid" in ''|*[!0-9]*) exit 1 ;; esac
+        if test "$(ps -ww -p "$pid" -o command=)" = 'timeout 180 /usr/local/libexec/ipadcharged'; then
+            kill -TERM "$pid"
+        fi
+    fi
+    ;;
+*) echo 'Usage: ipadcharge-session start|stop' >&2; exit 2 ;;
+esac

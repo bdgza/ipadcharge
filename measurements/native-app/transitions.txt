@@ -1,0 +1,10 @@
+Inhibition requested (enabled=1, assertion held=1)
+Preference saved
+Preference saved
+Inhibition requested (enabled=1, assertion held=1)
+Preference saved
+Apple-managed charging (enabled=1, assertion held=0)
+ChargeInhibit  0
+Preference saved
+Management disabled (enabled=0, assertion held=0)
+Lower 40%, upper 65%, interval 30 seconds

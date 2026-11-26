@@ -1,0 +1,45 @@
+host=1795696412 owner Master running (pid=62101)
+host=1795696412 observer Master running (pid=62098)
+host=1795696412 pid=1986 token=1795696412
+host=1795696412 owner observer arguments: -o 1986 1795696412
+host=1795696412 observer time=1795696412 query=0x00000000 absent owner=alive
+host=1795696413 observer time=1795696413 query=0x00000000 absent owner=alive
+host=1795696414 observer time=1795696414 query=0x00000000 absent owner=alive
+host=1795696415 observer time=1795696415 query=0x00000000 absent owner=alive
+host=1795696416 observer time=1795696416 query=0x00000000 absent owner=alive
+host=1795696417 owner time=1795696417 create=0x00000000 id=36954
+host=1795696417 observer time=1795696417 query=0x00000000 level=255 active owner=alive
+host=1795696418 observer time=1795696418 query=0x00000000 level=255 active owner=alive
+host=1795696419 observer time=1795696419 query=0x00000000 level=255 active owner=alive
+host=1795696420 disconnect event=1795696420 verified_command=/var/root/ipadcharge-validation.9bw4Qq/lifecycle -t
+host=1795696421 owner time=1795696420 release=0x00000000 signal=1
+host=1795696421 observer time=1795696421 query=0x00000000 absent owner=gone
+host=1795696422 observer time=1795696422 query=0x00000000 absent owner=gone
+host=1795696423 observer time=1795696423 query=0x00000000 absent owner=gone
+host=1795696424 observer time=1795696424 query=0x00000000 absent owner=gone
+host=1795696425 observer time=1795696425 query=0x00000000 absent owner=gone
+host=1795696426 observer time=1795696426 query=0x00000000 absent owner=gone
+host=1795696427 observer time=1795696427 query=0x00000000 absent owner=gone
+host=1795696428 observer time=1795696428 query=0x00000000 absent owner=gone
+host=1795696429 observer time=1795696429 query=0x00000000 absent owner=gone
+host=1795696430 observer time=1795696430 query=0x00000000 absent owner=gone
+host=1795696431 observer time=1795696431 query=0x00000000 absent owner=gone
+host=1795696432 observer time=1795696432 query=0x00000000 absent owner=gone
+host=1795696433 observer time=1795696433 query=0x00000000 absent owner=gone
+host=1795696434 observer time=1795696434 query=0x00000000 absent owner=gone
+host=1795696435 observer time=1795696435 query=0x00000000 absent owner=gone
+host=1795696437 observer time=1795696436 query=0x00000000 absent owner=gone
+host=1795696438 observer time=1795696438 query=0x00000000 absent owner=gone
+host=1795696439 observer time=1795696439 query=0x00000000 absent owner=gone
+host=1795696440 observer time=1795696440 query=0x00000000 absent owner=gone
+host=1795696441 observer time=1795696441 query=0x00000000 absent owner=gone
+host=1795696442 observer time=1795696442 query=0x00000000 absent owner=gone
+host=1795696443 observer time=1795696443 query=0x00000000 absent owner=gone
+host=1795696444 observer time=1795696444 query=0x00000000 absent owner=gone
+host=1795696445 observer time=1795696445 query=0x00000000 absent owner=gone
+host=1795696446 observer time=1795696446 query=0x00000000 absent owner=gone
+host=1795696447 observer time=1795696447 query=0x00000000 absent owner=gone
+host=1795696448 observer time=1795696448 query=0x00000000 absent owner=gone
+host=1795696449 observer time=1795696449 query=0x00000000 absent owner=gone
+host=1795696449 ssh_exit=255 created=1795696417 first_active=1795696417 first_absent=1795696421 absent_while_owner_alive=False
+host=1795696449 PASS

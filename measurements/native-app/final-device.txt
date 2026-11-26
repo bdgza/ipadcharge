@@ -1,0 +1,4 @@
+Management disabled (enabled=0, assertion held=0)
+Preference saved
+Controller offline
+ChargeInhibit  0
