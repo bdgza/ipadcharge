@@ -1,0 +1,102 @@
+Unexpected owned assertion; toggle off to clean up (enabled=0, assertion held=0)
+2243358497 1795947012 0 0 Unexpected owned assertion; toggle off to clean up
+40 65 30 2243358497
+1795898268 create id=36819 result=0x00000000
+1795898343 release id=36819 result=0x00000000
+1795898343 precreate-owned id=0 result=0x00000000
+1795898343 create id=36820 result=0x00000000
+1795898418 release id=36820 result=0x00000000
+1795898418 precreate-owned id=0 result=0x00000000
+1795898418 create id=36823 result=0x00000000
+1795898494 release id=36823 result=0x00000000
+1795898494 precreate-owned id=0 result=0x00000000
+1795898494 create id=36834 result=0x00000000
+1795898570 release id=36834 result=0x00000000
+1795898570 precreate-owned id=0 result=0x00000000
+1795898570 create id=36835 result=0x00000000
+1795898645 release id=36835 result=0x00000000
+1795898645 precreate-owned id=0 result=0x00000000
+1795898645 create id=36836 result=0x00000000
+1795898721 release id=36836 result=0x00000000
+1795898721 precreate-owned id=0 result=0x00000000
+1795898721 create id=36839 result=0x00000000
+1795898796 release id=36839 result=0x00000000
+1795898796 precreate-owned id=0 result=0x00000000
+1795898796 create id=36840 result=0x00000000
+1795898872 release id=36840 result=0x00000000
+1795898872 precreate-owned id=0 result=0x00000000
+1795898872 create id=36841 result=0x00000000
+1795898948 release id=36841 result=0x00000000
+1795898948 precreate-owned id=0 result=0x00000000
+1795898948 create id=36844 result=0x00000000
+1795899024 release id=36844 result=0x00000000
+1795899024 precreate-owned id=0 result=0x00000000
+1795899024 create id=36845 result=0x00000000
+1795899099 release id=36845 result=0x00000000
+1795899099 precreate-owned id=0 result=0x00000000
+1795899099 create id=36856 result=0x00000000
+1795899174 release id=36856 result=0x00000000
+1795899175 precreate-owned id=0 result=0x00000000
+1795899175 create id=36868 result=0x00000000
+1795899250 release id=36868 result=0x00000000
+1795899250 precreate-owned id=0 result=0x00000000
+1795899250 create id=36871 result=0x00000000
+1795899325 release id=36871 result=0x00000000
+1795899325 precreate-owned id=0 result=0x00000000
+1795899325 create id=36872 result=0x00000000
+1795899401 release id=36872 result=0x00000000
+1795899401 precreate-owned id=0 result=0x00000000
+1795899401 create id=36877 result=0x00000000
+1795899477 release id=36877 result=0x00000000
+1795899477 precreate-owned id=0 result=0x00000000
+1795899477 create id=36878 result=0x00000000
+1795899552 release id=36878 result=0x00000000
+1795899552 precreate-owned id=0 result=0x00000000
+1795899552 create id=36879 result=0x00000000
+1795899627 release id=36879 result=0x00000000
+1795899627 precreate-owned id=0 result=0xffffffff
+1795899627 Unexpected owned assertion; toggle off to clean up id=36879 result=0x00000000
+<CFBasicHash 0x14d50620 [0x39c1a7d8]>{type = immutable dict, count = 1,
+entries =>
+	1 : <CFNumber 0x14d50c30 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type} = <CFArray 0x14d50c10 [0x39c1a7d8]>{type = immutable, count = 1, values = (
+	0 : <CFBasicHash 0x14d50b60 [0x39c1a7d8]>{type = immutable dict, count = 10,
+entries =>
+	0 : <CFString 0x364766d8 [0x39c1a7d8]>{contents = "AssertName"} = <CFString 0x14d50890 [0x39c1a7d8]>{contents = "SpringBoard:2889:2889-962969F8-D6ED-4C75-8B81-73FC9609DC1E [FBSystemApp] [0x14d55cc0]"}
+	1 : <CFString 0x14d507d0 [0x39c1a7d8]>{contents = "AssertPID"} = <CFNumber 0x14d508f0 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type}
+	2 : <CFString 0x3647d558 [0x39c1a7d8]>{contents = "AssertLevel"} = <CFNumber 0x14d50900 [0x39c1a7d8]>{value = +255, type = kCFNumberSInt64Type}
+	3 : <CFString 0x14d507f0 [0x39c1a7d8]>{contents = "Process Name"} = <CFString 0x36470cc8 [0x39c1a7d8]>{contents = "assertiond"}
+	4 : <CFString 0x14d50810 [0x39c1a7d8]>{contents = "AssertionTrueType"} = <CFString 0x3647e208 [0x39c1a7d8]>{contents = "PreventUserIdleSystemSleep"}
+	6 : <CFString 0x36470768 [0x39c1a7d8]>{contents = "AssertionOnBehalfOfPID"} = <CFNumber 0x14d50910 [0x39c1a7d8]>{value = +2889, type = kCFNumberSInt64Type}
+	7 : <CFString 0x14d50830 [0x39c1a7d8]>{contents = "GlobalUniqueID"} = <CFNumber 0x14d50920 [0x39c1a7d8]>{value = +1401198720685564, type = kCFNumberSInt64Type}
+	9 : <CFString 0x14d50850 [0x39c1a7d8]>{contents = "AssertionId"} = <CFNumber 0x14d50930 [0x39c1a7d8]>{value = +38396, type = kCFNumberSInt64Type}
+	10 : <CFString 0x36479eb8 [0x39c1a7d8]>{contents = "AssertType"} = <CFString 0x36475328 [0x39c1a7d8]>{contents = "NoIdleSleepAssertion"}
+	12 : <CFString 0x14d50870 [0x39c1a7d8]>{contents = "AssertStartWhen"} = 2026-11-29 08:00:04 +0000
+}
+
+)}
+}
+query=0x0
+System-wide assertion levels (20 types)
+DisplayWake  0
+PreventDiskIdle  0
+ChargeInhibit  0
+InteractivePushServiceTask  0
+DisableInflow  0
+CPUBoundAssertion  0
+EnableIdleSleep  1
+PreventSystemSleep  0
+ExternalMedia  0
+SystemIsActive  0
+ApplePushServiceTask  0
+UserIsActive  0
+PreventUserIdleDisplaySleep  0
+PreventUserIdleSystemSleep  1
+BackgroundTask  0
+InternalPreventSleep  0
+NetworkClientActive  0
+AwakeOnReservePower  0
+DisableLowPowerBatteryWarnings  0
+InternalPreventDisplaySleep  0
+ 5980 /usr/local/libexec/ipadcharged
+ 9352 sh -c /usr/local/bin/ipadchargectl status; cat /var/run/ipadcharge/status; cat /var/mobile/Library/iPadCharge/config; tail -55 /var/run/ipadcharge/events.log; /var/root/ipad-assertions-readonly 2>&1; /usr/local/bin/ipadcharge assertions; ps -axww -o pid=,command= | grep ipadcharged
+ 9360 grep ipadcharged

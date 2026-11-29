@@ -1,0 +1,170 @@
+Fri Nov 27 13:36:47 CET 2026
+Apple-managed charging (enabled=1, assertion held=0)
+1543073012 1795783007 1 0 Apple-managed charging
+Lower 40%, upper 65%, interval 30 seconds
+{"schema_version":2,"read_time_unix_s":1795783007,"driver_update_time_raw":1795782992,"driver_snapshot_age_s":15,"battery_data_soc_percent":39,"raw_capacity_percent":33.40213696,"reported_capacity_percent":35,"absolute_capacity_raw":3372,"raw_current_capacity_mah":2751,"raw_max_capacity_mah":8236,"current_capacity_mah":2905,"max_capacity_mah":8300,"iops_remaining_percent":35,"iops_internal_percent":35,"charge_percent":35,"iops_return_code":0,"iops_minus_reported_pp":0,"display_minus_raw_pp":1.59786304,"health_percent":71.79930796,"temperature_c":39.8,"voltage_mv":3735,"instant_current_ma":-428,"is_charging":true,"external_connected":true,"external_charge_capable":true,"fully_charged":false,"snapshot_sequence":"single","charge_source":"IOPSGetPercentRemaining"}
+iPadCharge 0.3.0
+IORegistry class           AppleARMPMUCharger
+Device model               iPad3,5
+Driver bundle identifier   com.apple.driver.AppleARMPlatform
+Design capacity            11560 mAh
+Reported max capacity      8300 mAh
+Raw max capacity           8236 mAh
+Reported current capacity  2905 mAh
+Raw current capacity       2751 mAh
+Battery health (estimate)  71.8%
+Cycle count                468
+Charge rate limit index    0
+Charger configuration      3150
+Adapter power rating       7 W
+Adapter voltage rating     Unavailable
+Adapter current rating     Unavailable
+System-wide assertion levels (20 types)
+DisplayWake  0
+PreventDiskIdle  0
+ChargeInhibit  0
+InteractivePushServiceTask  0
+DisableInflow  0
+CPUBoundAssertion  0
+EnableIdleSleep  1
+PreventSystemSleep  0
+ExternalMedia  0
+SystemIsActive  0
+ApplePushServiceTask  0
+UserIsActive  0
+PreventUserIdleDisplaySleep  0
+PreventUserIdleSystemSleep  1
+BackgroundTask  0
+InternalPreventSleep  0
+NetworkClientActive  0
+AwakeOnReservePower  0
+DisableLowPowerBatteryWarnings  0
+InternalPreventDisplaySleep  0
+local.ipadcharge.controller = {
+	active count = 1
+	path = /Library/LaunchDaemons/local.ipadcharge.controller.plist
+	state = running
+
+	program = /usr/local/libexec/ipadcharged
+	arguments = {
+		/usr/local/libexec/ipadcharged
+	}
+
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		XPC_SERVICE_NAME => local.ipadcharge.controller
+	}
+
+	domain = com.apple.xpc.launchd.domain.system
+	minimum runtime = 10
+	exit timeout = 5
+	runs = 1
+	successive crashes = 0
+	excessive crashing = 0
+	pid = 2661
+	immediate reason = xpc event
+	forks = 0
+	execs = 1
+	trampolined = 1
+	started suspended = 0
+	proxy started suspended = 0
+	last exit code = (never exited)
+
+	event triggers = {
+		com.apple.launchd.WatchPaths => {
+			state = 0
+			service = local.ipadcharge.controller
+			stream = com.apple.fsevents.matching
+			descriptor = {
+				"WatchPaths" => [
+					0 = "/var/mobile/Library/iPadCharge/wake"
+				]
+			}
+		}
+	}
+
+	endpoints = {
+	}
+
+	dynamic endpoints = {
+	}
+
+	pid-local endpoints = {
+	}
+
+	instance-specific endpoints = {
+	}
+
+	event channels = {
+		"com.apple.fsevents.matching" = {
+			port = 0x3dcdf
+			active = 0
+			managed = 1
+			reset = 0
+			hide = 0
+		}
+	}
+
+	sockets = {
+	}
+
+	spawn type = adaptive
+	jetsam priority = 3
+	jetsam memory limit (active) = 5 MB
+	jetsam memory limit (inactive) = 5 MB
+	jetsamproperties category = daemon
+	allowed to execute = 0
+	submitted job. ignore execute allowed
+	cpumon = default
+
+	properties = {
+		partial import = 0
+		launchd bundle = 0
+		xpc bundle = 0
+		keepalive = 0
+		runatload = 0
+		dirty at shutdown = 0
+		low priority i/o = 0
+		low priority background i/o = 0
+		exception handler = 0
+		multiple instances = 0
+		supports transactions = 1
+		supports pressured exit = 1
+		enter kdp before kill = 0
+		wait for debugger = 0
+		app = 0
+		system app = 0
+		inetd-compatible = 0
+		inetd listener = 0
+		abandon process group = 0
+		one-shot = 0
+		requires reap = 0
+		event monitor = 0
+		penalty box = 0
+		pended non-demand spawn = 0
+		role account = 0
+		launch only once = 0
+		system support = 0
+		app-like = 0
+		inferred program = 1
+		ios home screen app = 0
+		abandon coalition = 0
+		extension = 0
+		nano allocator = 0
+		no initgroups = 0
+		endpoints initialized = 1
+		platform binary = 0
+		disallow all lookups = 0
+	}
+}
+total 8
+-rw------- 1 root daemon  0 Nov 26 15:44 owner
+-rw-r--r-- 1 root daemon  0 Nov 26 15:48 session.log
+-rw-r--r-- 1 root daemon  5 Nov 26 15:48 session.pid
+-rw-r--r-- 1 root daemon 49 Nov 27 13:36 status
+ 2661 /usr/local/libexec/ipadcharged
+ 4903 sh -c date; /usr/local/bin/ipadchargectl status; cat /var/run/ipadcharge/status; /usr/local/bin/ipadchargectl config; /usr/local/bin/ipadcharge status --json; /usr/local/bin/ipadcharge info; /usr/local/bin/ipadcharge assertions; launchctl print system/local.ipadcharge.controller; ls -l /var/run/ipadcharge; ps -axww -o pid=,command= | grep ipadcharged
+ 4914 grep ipadcharged

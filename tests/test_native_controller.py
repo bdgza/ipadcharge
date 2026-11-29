@@ -8,6 +8,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class NativeController(unittest.TestCase):
+    def test_owned_cleanup_scope(self):
+        with tempfile.TemporaryDirectory() as directory:
+            exe=Path(directory)/'scope'
+            subprocess.run(['xcrun','--sdk','macosx','clang','-Iinclude','-Icontroller',
+                            '-DRUNDIR="."','tests/ownership.c','controller/shared.c',
+                            'tests/controller_fixture.c','src/battery.c','-framework',
+                            'CoreFoundation','-o',exe],cwd=ROOT,check=True)
+            subprocess.run([exe],cwd=directory,check=True)
+
     def test_delayed_wakeups(self):
         with tempfile.TemporaryDirectory() as tmp:
             exe = Path(tmp)/'deadline'
@@ -45,13 +54,13 @@ class NativeController(unittest.TestCase):
             try:
                 wait('disabled')
                 self.assertNotEqual(subprocess.run([work/'daemon'],cwd=work,timeout=2).returncode,0)
-                cli('enable');wait('Apple-managed')
+                cli('enable');wait('Charging observation unavailable')
                 sample(65);wait('held=1')
                 sample(55);time.sleep(1.2);wait('held=1')
                 sample(40);wait('held=0')
                 sample(68);wait('held=1')
                 sample(68,0);wait('disconnected')
-                sample(55);wait('Apple-managed')
+                sample(55);wait('Charging observation unavailable')
                 cli('high','55');wait('held=1')
                 sample(55,age=80);wait('Unreliable');self.assertFalse((work/'held').exists())
                 for percent, reported in [(70,55),(-1,-1)]:
@@ -59,7 +68,11 @@ class NativeController(unittest.TestCase):
                     sample(percent,reported=reported);cli('enable');wait('Unreliable')
                 cli('restore');wait('disabled')
                 sample(70);(work/'create-error').touch();cli('enable');wait('creation failed')
-                (work/'create-error').unlink();cli('disable');wait('disabled')
+                (work/'create-error').unlink()
+                (work/'held').touch()
+                # Fresh enable cleans only this owner's leftover and then retries.
+                cli('enable');wait('held=1')
+                cli('disable');wait('disabled')
                 cli('enable');wait('held=1')
                 (work/'release-error').touch();cli('restore');wait('Release failed')
                 (work/'release-error').unlink();wait('disabled');wait('held=0')

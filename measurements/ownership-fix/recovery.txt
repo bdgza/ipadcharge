@@ -1,0 +1,40 @@
+Preference saved
+Inhibition requested (enabled=1, assertion held=1)
+ChargeInhibit  1
+Preference saved
+Management disabled; Inhibition clear; awaiting charge (enabled=0, assertion held=0)
+ChargeInhibit  0
+<CFBasicHash 0x14d07290 [0x39c1a7d8]>{type = immutable dict, count = 1,
+entries =>
+	1 : <CFNumber 0x14d078a0 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type} = <CFArray 0x14d07880 [0x39c1a7d8]>{type = immutable, count = 1, values = (
+	0 : <CFBasicHash 0x14d077d0 [0x39c1a7d8]>{type = immutable dict, count = 10,
+entries =>
+	0 : <CFString 0x364766d8 [0x39c1a7d8]>{contents = "AssertName"} = <CFString 0x14d07510 [0x39c1a7d8]>{contents = "SpringBoard:2889:2889-962969F8-D6ED-4C75-8B81-73FC9609DC1E [FBSystemApp] [0x14d55cc0]"}
+	1 : <CFString 0x14d072c0 [0x39c1a7d8]>{contents = "AssertPID"} = <CFNumber 0x14d072e0 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type}
+	2 : <CFString 0x3647d558 [0x39c1a7d8]>{contents = "AssertLevel"} = <CFNumber 0x14d07570 [0x39c1a7d8]>{value = +255, type = kCFNumberSInt64Type}
+	3 : <CFString 0x14d07470 [0x39c1a7d8]>{contents = "Process Name"} = <CFString 0x36470cc8 [0x39c1a7d8]>{contents = "assertiond"}
+	4 : <CFString 0x14d07490 [0x39c1a7d8]>{contents = "AssertionTrueType"} = <CFString 0x3647e208 [0x39c1a7d8]>{contents = "PreventUserIdleSystemSleep"}
+	6 : <CFString 0x36470768 [0x39c1a7d8]>{contents = "AssertionOnBehalfOfPID"} = <CFNumber 0x14d07580 [0x39c1a7d8]>{value = +2889, type = kCFNumberSInt64Type}
+	7 : <CFString 0x14d074b0 [0x39c1a7d8]>{contents = "GlobalUniqueID"} = <CFNumber 0x14d07590 [0x39c1a7d8]>{value = +880635799503366, type = kCFNumberSInt64Type}
+	9 : <CFString 0x14d074d0 [0x39c1a7d8]>{contents = "AssertionId"} = <CFNumber 0x14d075a0 [0x39c1a7d8]>{value = +33286, type = kCFNumberSInt64Type}
+	10 : <CFString 0x36479eb8 [0x39c1a7d8]>{contents = "AssertType"} = <CFString 0x36475328 [0x39c1a7d8]>{contents = "NoIdleSleepAssertion"}
+	12 : <CFString 0x14d074f0 [0x39c1a7d8]>{contents = "AssertStartWhen"} = 2026-11-27 22:20:01 +0000
+}
+
+)}
+}
+query=0x0
+1795813233 Unexpected owned assertion; control stopped id=33079 result=0x00000000
+1795818236 remaining-owned id=0 result=0x00000000
+1795818236 observed-current-mA id=0 result=0x000002d3
+1795818236 Management disabled; Charging observed (+723 mA) id=33079 result=0x00000000
+1795818241 remaining-owned id=0 result=0x00000000
+1795818241 observed-current-mA id=0 result=0x000002d1
+1795818241 Management disabled; Charging observed (+721 mA) id=33079 result=0x00000000
+1795818337 precreate-owned id=0 result=0x00000000
+1795818337 create id=33326 result=0x00000000
+1795818337 Inhibition requested id=33326 result=0x00000001
+1795818340 release id=33326 result=0x00000000
+1795818340 remaining-owned id=0 result=0x00000000
+1795818340 observed-current-mA id=0 result=0xfffffff4
+1795818340 Management disabled; Inhibition clear; awaiting charge id=33326 result=0x00000000

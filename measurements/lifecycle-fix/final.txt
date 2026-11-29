@@ -1,0 +1,9 @@
+Management disabled; Inhibition clear; awaiting charge (enabled=0, assertion held=0)
+ChargeInhibit  0
+1795947231 Management disabled; Inhibition clear; awaiting charge id=0 result=0x00000000
+1795947236 inventory-empty id=0 result=0x00000000
+1795947236 remaining-owned id=0 result=0x00000000
+1795947236 observed-current-mA id=0 result=0xfffffffa
+1795947242 inventory-empty id=0 result=0x00000000
+1795947242 remaining-owned id=0 result=0x00000000
+1795947242 observed-current-mA id=0 result=0xfffffffa

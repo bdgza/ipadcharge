@@ -1,0 +1,23 @@
+Preference saved
+Management disabled; Charging observed (+723 mA) (enabled=0, assertion held=0)
+<CFBasicHash 0x1666cc10 [0x39c1a7d8]>{type = immutable dict, count = 1,
+entries =>
+	1 : <CFNumber 0x1666d190 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type} = <CFArray 0x1666d170 [0x39c1a7d8]>{type = immutable, count = 1, values = (
+	0 : <CFBasicHash 0x1666d0c0 [0x39c1a7d8]>{type = immutable dict, count = 10,
+entries =>
+	0 : <CFString 0x364766d8 [0x39c1a7d8]>{contents = "AssertName"} = <CFString 0x1666ce10 [0x39c1a7d8]>{contents = "SpringBoard:2889:2889-962969F8-D6ED-4C75-8B81-73FC9609DC1E [FBSystemApp] [0x14d55cc0]"}
+	1 : <CFString 0x1666cb30 [0x39c1a7d8]>{contents = "AssertPID"} = <CFNumber 0x1666cb90 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type}
+	2 : <CFString 0x3647d558 [0x39c1a7d8]>{contents = "AssertLevel"} = <CFNumber 0x1666cc40 [0x39c1a7d8]>{value = +255, type = kCFNumberSInt64Type}
+	3 : <CFString 0x1666cb50 [0x39c1a7d8]>{contents = "Process Name"} = <CFString 0x36470cc8 [0x39c1a7d8]>{contents = "assertiond"}
+	4 : <CFString 0x1666cb70 [0x39c1a7d8]>{contents = "AssertionTrueType"} = <CFString 0x3647e208 [0x39c1a7d8]>{contents = "PreventUserIdleSystemSleep"}
+	6 : <CFString 0x36470768 [0x39c1a7d8]>{contents = "AssertionOnBehalfOfPID"} = <CFNumber 0x1666ce70 [0x39c1a7d8]>{value = +2889, type = kCFNumberSInt64Type}
+	7 : <CFString 0x1666cdb0 [0x39c1a7d8]>{contents = "GlobalUniqueID"} = <CFNumber 0x1666ce80 [0x39c1a7d8]>{value = +880635799503366, type = kCFNumberSInt64Type}
+	9 : <CFString 0x1666cdd0 [0x39c1a7d8]>{contents = "AssertionId"} = <CFNumber 0x1666ce90 [0x39c1a7d8]>{value = +33286, type = kCFNumberSInt64Type}
+	10 : <CFString 0x36479eb8 [0x39c1a7d8]>{contents = "AssertType"} = <CFString 0x36475328 [0x39c1a7d8]>{contents = "NoIdleSleepAssertion"}
+	12 : <CFString 0x1666cdf0 [0x39c1a7d8]>{contents = "AssertStartWhen"} = 2026-11-27 22:20:01 +0000
+}
+
+)}
+}
+query=0x0
+ChargeInhibit  0

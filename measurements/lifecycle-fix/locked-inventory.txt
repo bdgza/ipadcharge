@@ -1,0 +1,23 @@
+1795947140 result=0x0 dictionary=NULL count=-1
+query=0x0
+System-wide assertion levels (20 types)
+DisplayWake  0
+PreventDiskIdle  0
+ChargeInhibit  0
+InteractivePushServiceTask  0
+DisableInflow  0
+CPUBoundAssertion  0
+EnableIdleSleep  1
+PreventSystemSleep  0
+ExternalMedia  0
+SystemIsActive  0
+ApplePushServiceTask  0
+UserIsActive  0
+PreventUserIdleDisplaySleep  0
+PreventUserIdleSystemSleep  0
+BackgroundTask  0
+InternalPreventSleep  0
+NetworkClientActive  0
+AwakeOnReservePower  0
+DisableLowPowerBatteryWarnings  0
+InternalPreventDisplaySleep  0

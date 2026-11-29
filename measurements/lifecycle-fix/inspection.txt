@@ -1,0 +1,13 @@
+build/ipadcharged: Mach-O executable arm_v7
+build/ipadcharged:
+	/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation (compatibility version 150.0.0, current version 1349.7.0)
+	/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit (compatibility version 1.0.0, current version 275.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1238.60.2)
+build/ipadcharged:
+(__TEXT,__text) section
+_main:
+00008000	e92d40f0	push	{r4, r5, r6, r7, lr}
+00008004	e28d700c	add	r7, sp, #12
+00008008	e92d0d00	push	{r8, r10, r11}
+0000800c	e24d4040	sub	r4, sp, #64
+00008010	e7c3401f	bfc	r4, #0, #4

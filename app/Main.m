@@ -132,7 +132,7 @@ static NSString *reading(double x, NSString *format){
 }
 -(void)toggle:(UISwitch*)sw{
     [[NSUserDefaults standardUserDefaults] setInteger:boot_time() forKey:@"lastBoot"];
-    if(sw.on && !online){[self startOwner];[self refresh];}
+    if(sw.on){[self startOwner];[self refresh];}
     else [self apply:sw.on?"enable":"disable" value:0];
 }
 -(void)tableView:(UITableView*)t didSelectRowAtIndexPath:(NSIndexPath*)ip{

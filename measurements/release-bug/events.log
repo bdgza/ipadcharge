@@ -1,0 +1,24 @@
+1795783228 remaining-owned id=0 result=0x00000000
+1795783228 observed-current-mA id=0 result=0xfffffe6b
+1795783228 Management disabled; Inhibition clear; awaiting charge id=0 result=0x00000000
+1795783234 remaining-owned id=0 result=0x00000000
+1795783234 observed-current-mA id=0 result=0xfffffe6b
+1795783239 remaining-owned id=0 result=0x00000000
+1795783239 observed-current-mA id=0 result=0xfffffe87
+1795783244 remaining-owned id=0 result=0x00000000
+1795783244 observed-current-mA id=0 result=0xfffffe87
+1795783250 remaining-owned id=0 result=0x00000000
+1795783250 observed-current-mA id=0 result=0xfffffe87
+1795783255 remaining-owned id=0 result=0x00000000
+1795783255 observed-current-mA id=0 result=0xfffffe87
+1795783260 remaining-owned id=0 result=0x00000000
+1795783260 observed-current-mA id=0 result=0xfffffe8a
+1795783266 remaining-owned id=0 result=0x00000000
+1795783266 observed-current-mA id=0 result=0xfffffe8a
+1795783271 remaining-owned id=0 result=0x00000000
+1795783271 observed-current-mA id=0 result=0xfffffe8a
+1795783276 remaining-owned id=0 result=0x00000000
+1795783276 observed-current-mA id=0 result=0xfffffe8a
+1795783276 Management disabled; Warning: no charge; check adapter/load/temperature id=0 result=0x00000000
+1795783282 remaining-owned id=0 result=0x00000000
+1795783282 observed-current-mA id=0 result=0xfffffe70

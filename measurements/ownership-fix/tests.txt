@@ -1,0 +1,18 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 26.439s
+
+OK
+.F
+======================================================================
+FAIL: test_renewal_rechecks_sample_and_reacquires (test_demand.DemandStart)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/bdegroot/Developer/ipadcharge/tests/test_demand.py", line 74, in test_renewal_rechecks_sample_and_reacquires
+    self.assertIn('Inhibition requested',status.read_text())
+AssertionError: 'Inhibition requested' not found in '3037358654 1795818252 1 1 Waiting for released assertion to clear\n'
+
+----------------------------------------------------------------------
+Ran 2 tests in 3.626s
+
+FAILED (failures=1)

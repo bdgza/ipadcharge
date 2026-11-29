@@ -1,0 +1,61 @@
+<CFBasicHash 0x14d75450 [0x39c1a7d8]>{type = immutable dict, count = 2,
+entries =>
+	1 : <CFNumber 0x14d759c0 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type} = <CFArray 0x14e70850 [0x39c1a7d8]>{type = immutable, count = 1, values = (
+	0 : <CFBasicHash 0x14e70760 [0x39c1a7d8]>{type = immutable dict, count = 10,
+entries =>
+	0 : <CFString 0x364766d8 [0x39c1a7d8]>{contents = "AssertName"} = <CFString 0x14d75730 [0x39c1a7d8]>{contents = "SpringBoard:2889:2889-962969F8-D6ED-4C75-8B81-73FC9609DC1E [FBSystemApp] [0x14d55cc0]"}
+	1 : <CFString 0x14d75370 [0x39c1a7d8]>{contents = "AssertPID"} = <CFNumber 0x14d753d0 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type}
+	2 : <CFString 0x3647d558 [0x39c1a7d8]>{contents = "AssertLevel"} = <CFNumber 0x14d75480 [0x39c1a7d8]>{value = +255, type = kCFNumberSInt64Type}
+	3 : <CFString 0x14d75390 [0x39c1a7d8]>{contents = "Process Name"} = <CFString 0x36470cc8 [0x39c1a7d8]>{contents = "assertiond"}
+	4 : <CFString 0x14d753b0 [0x39c1a7d8]>{contents = "AssertionTrueType"} = <CFString 0x3647e208 [0x39c1a7d8]>{contents = "PreventUserIdleSystemSleep"}
+	6 : <CFString 0x36470768 [0x39c1a7d8]>{contents = "AssertionOnBehalfOfPID"} = <CFNumber 0x14d75790 [0x39c1a7d8]>{value = +2889, type = kCFNumberSInt64Type}
+	7 : <CFString 0x14d756d0 [0x39c1a7d8]>{contents = "GlobalUniqueID"} = <CFNumber 0x14d757a0 [0x39c1a7d8]>{value = +1401198720685564, type = kCFNumberSInt64Type}
+	9 : <CFString 0x14d756f0 [0x39c1a7d8]>{contents = "AssertionId"} = <CFNumber 0x14d757b0 [0x39c1a7d8]>{value = +38396, type = kCFNumberSInt64Type}
+	10 : <CFString 0x36479eb8 [0x39c1a7d8]>{contents = "AssertType"} = <CFString 0x36475328 [0x39c1a7d8]>{contents = "NoIdleSleepAssertion"}
+	12 : <CFString 0x14d75710 [0x39c1a7d8]>{contents = "AssertStartWhen"} = 2026-11-29 08:00:04 +0000
+}
+
+)}
+	2 : <CFNumber 0x14e70bf0 [0x39c1a7d8]>{value = +113, type = kCFNumberSInt64Type} = <CFArray 0x14e70bd0 [0x39c1a7d8]>{type = immutable, count = 1, values = (
+	0 : <CFBasicHash 0x14e70b40 [0x39c1a7d8]>{type = immutable dict, count = 14,
+entries =>
+	0 : <CFString 0x14d75370 [0x39c1a7d8]>{contents = "AssertPID"} = <CFNumber 0x14e70790 [0x39c1a7d8]>{value = +113, type = kCFNumberSInt64Type}
+	1 : <CFString 0x364766d8 [0x39c1a7d8]>{contents = "AssertName"} = <CFString 0x14e70a10 [0x39c1a7d8]>{contents = "com.apple.persistentconnection[DuetHeuristic-BM,113,com.apple.Duet.DuetActivityScheduler.ActivityEvaluationTimer-PendingSimpleTimer(0x145a9fd0)]"}
+	2 : <CFString 0x14d75710 [0x39c1a7d8]>{contents = "AssertStartWhen"} = 2026-11-29 10:10:49 +0000
+	3 : <CFString 0x14e708c0 [0x39c1a7d8]>{contents = "TimeoutAction"} = <CFString 0x14e70b20 [0x39c1a7d8]>{contents = "TimeoutActionTurnOff"}
+	6 : <CFString 0x14d75a20 [0x39c1a7d8]>{contents = "TimeoutSeconds"} = <CFNumber 0x14e70900 [0x39c1a7d8]>{value = +25.00000000000000000000, type = kCFNumberFloat64Type}
+	10 : <CFString 0x14d75390 [0x39c1a7d8]>{contents = "Process Name"} = <CFString 0x3647aa08 [0x39c1a7d8]>{contents = "DuetHeuristic-BM"}
+	12 : <CFString 0x14d756f0 [0x39c1a7d8]>{contents = "AssertionId"} = <CFNumber 0x14e70910 [0x39c1a7d8]>{value = +38756, type = kCFNumberSInt64Type}
+	14 : <CFString 0x14d756d0 [0x39c1a7d8]>{contents = "GlobalUniqueID"} = <CFNumber 0x14e70920 [0x39c1a7d8]>{value = +1434892739123044, type = kCFNumberSInt64Type}
+	15 : <CFString 0x14e70870 [0x39c1a7d8]>{contents = "AssertTimeoutTimeLeft"} = <CFNumber 0x14e70930 [0x39c1a7d8]>{value = +25, type = kCFNumberSInt64Type}
+	16 : <CFString 0x3647d558 [0x39c1a7d8]>{contents = "AssertLevel"} = <CFNumber 0x14e70940 [0x39c1a7d8]>{value = +255, type = kCFNumberSInt64Type}
+	18 : <CFString 0x14e70890 [0x39c1a7d8]>{contents = "AssertTimeoutUpdateTime"} = 2026-11-29 10:10:49 +0000
+	20 : <CFString 0x36479eb8 [0x39c1a7d8]>{contents = "AssertType"} = <CFString 0x36475328 [0x39c1a7d8]>{contents = "NoIdleSleepAssertion"}
+	21 : <CFString 0x36473cd8 [0x39c1a7d8]>{contents = "Details"} = <CFString 0x14e70ae0 [0x39c1a7d8]>{contents = "Staying awake for pending PCSimpleTimer"}
+	22 : <CFString 0x14d753b0 [0x39c1a7d8]>{contents = "AssertionTrueType"} = <CFString 0x3647e208 [0x39c1a7d8]>{contents = "PreventUserIdleSystemSleep"}
+}
+
+)}
+}
+query=0x0
+System-wide assertion levels (20 types)
+DisplayWake  0
+PreventDiskIdle  0
+ChargeInhibit  0
+InteractivePushServiceTask  0
+DisableInflow  0
+CPUBoundAssertion  0
+EnableIdleSleep  1
+PreventSystemSleep  0
+ExternalMedia  0
+SystemIsActive  0
+ApplePushServiceTask  0
+UserIsActive  0
+PreventUserIdleDisplaySleep  0
+PreventUserIdleSystemSleep  1
+BackgroundTask  0
+InternalPreventSleep  0
+NetworkClientActive  0
+AwakeOnReservePower  0
+DisableLowPowerBatteryWarnings  0
+InternalPreventDisplaySleep  0

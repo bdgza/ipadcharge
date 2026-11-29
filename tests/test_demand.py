@@ -45,7 +45,7 @@ int main(void) {
 #undef monotime
 double monotime(void);
 double simulated_time(void){
-    return monotime()+(access("advance",F_OK)==0 ? 76 : 0);
+    return monotime()+(access("advance",F_OK)==0 ? 76 : 0)+(access("advance-again",F_OK)==0 ? 50 : 0);
 }
 ''')
             args=['xcrun','--sdk','macosx','clang','-Iinclude','-Icontroller','-DRUNDIR="."',
@@ -56,7 +56,7 @@ double simulated_time(void){
             (work/'sample').write_text('70 1 0 70')
             owner=subprocess.Popen([work/'owner'],cwd=work)
             def wait_for(predicate):
-                for _ in range(80):
+                for _ in range(160):
                     if predicate(): return
                     time.sleep(.05)
                 self.fail('owner did not reach expected state')
@@ -67,10 +67,23 @@ double simulated_time(void){
                 (work/'config').write_text('40 65 120 '+token)
                 held=work/'held'
                 wait_for(held.exists)
+                (work/'empty-inventory').touch()
                 with held.open() as original:
                     (work/'advance').touch()
                     wait_for(lambda: held.exists() and held.stat().st_ino!=os.fstat(original.fileno()).st_ino)
-                self.assertIn('Inhibition requested',status.read_text())
+                wait_for(lambda: 'Inhibition requested' in status.read_text())
+                (work/'empty-inventory').unlink()
+                (work/'sample').write_text('39 1 0 39 -386')
+                # Trigger immediate reevaluation after the renewed assertion.
+                (work/'config').write_text('40 65 1 '+token)
+                wait_for(lambda: not held.exists())
+                wait_for(lambda: 'awaiting charge' in status.read_text())
+                self.assertNotIn('Charging observed',status.read_text())
+                # Advance monotonic time a second time to test delayed recovery warning.
+                (work/'advance-again').touch()
+                wait_for(lambda: 'Warning: no charge' in status.read_text())
+                (work/'sample').write_text('39 1 0 39 777')
+                wait_for(lambda: 'Charging observed' in status.read_text())
             finally:
                 owner.terminate()
                 owner.wait(timeout=4)

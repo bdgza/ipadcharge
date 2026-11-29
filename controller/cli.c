@@ -22,7 +22,7 @@ int main(int argc,char **argv){
         value=(int)n;
     }else if(argc!=2 || (strcmp(argv[1],"enable") && strcmp(argv[1],"disable") && strcmp(argv[1],"defaults") && strcmp(argv[1],"restore")))goto usage;
     if(!getuid() && (setgid(501) || setuid(501)))return 1;
-    if(config_edit(argv[1],value,online?s.session:0)){fputs("Configuration update failed\n",stderr);return 1;}
+    if(!strcmp(argv[1],"enable") ? request_start() : config_edit(argv[1],value,online?s.session:0)){fputs("Configuration update failed\n",stderr);return 1;}
     puts("Preference saved");return 0;
 usage:
     fputs("ipadchargectl status|config|low N|high N|interval N|enable|disable|defaults|restore\n",stderr);return 2;

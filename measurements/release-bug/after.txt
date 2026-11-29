@@ -1,0 +1,12 @@
+Controller offline
+ChargeInhibit  0
+{"schema_version":2,"read_time_unix_s":1795783219,"driver_update_time_raw":1795783218,"driver_snapshot_age_s":1,"battery_data_soc_percent":34,"raw_capacity_percent":33.08644973,"reported_capacity_percent":34,"absolute_capacity_raw":3346,"raw_current_capacity_mah":2725,"raw_max_capacity_mah":8236,"current_capacity_mah":2822,"max_capacity_mah":8300,"iops_remaining_percent":34,"iops_internal_percent":34,"charge_percent":34,"iops_return_code":0,"iops_minus_reported_pp":0,"display_minus_raw_pp":0.9135502671,"health_percent":71.79930796,"temperature_c":39.9,"voltage_mv":3732,"instant_current_ma":-405,"is_charging":true,"external_connected":true,"external_charge_capable":true,"fully_charged":false,"snapshot_sequence":"single","charge_source":"IOPSGetPercentRemaining"}
+local.ipadcharge.controller = {
+	active count = 0
+	path = /Library/LaunchDaemons/local.ipadcharge.controller.plist
+	state = waiting
+
+	program = /usr/local/libexec/ipadcharged
+	arguments = {
+		/usr/local/libexec/ipadcharged
+	}

@@ -1,0 +1,21 @@
+<CFBasicHash 0x156391c0 [0x39c1a7d8]>{type = immutable dict, count = 1,
+entries =>
+	1 : <CFNumber 0x156397d0 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type} = <CFArray 0x156397b0 [0x39c1a7d8]>{type = immutable, count = 1, values = (
+	0 : <CFBasicHash 0x15639700 [0x39c1a7d8]>{type = immutable dict, count = 10,
+entries =>
+	0 : <CFString 0x364766d8 [0x39c1a7d8]>{contents = "AssertName"} = <CFString 0x15639430 [0x39c1a7d8]>{contents = "SpringBoard:2889:2889-962969F8-D6ED-4C75-8B81-73FC9609DC1E [FBSystemApp] [0x14d55cc0]"}
+	1 : <CFString 0x15639370 [0x39c1a7d8]>{contents = "AssertPID"} = <CFNumber 0x15639490 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type}
+	2 : <CFString 0x3647d558 [0x39c1a7d8]>{contents = "AssertLevel"} = <CFNumber 0x156394a0 [0x39c1a7d8]>{value = +255, type = kCFNumberSInt64Type}
+	3 : <CFString 0x15639390 [0x39c1a7d8]>{contents = "Process Name"} = <CFString 0x36470cc8 [0x39c1a7d8]>{contents = "assertiond"}
+	4 : <CFString 0x156393b0 [0x39c1a7d8]>{contents = "AssertionTrueType"} = <CFString 0x3647e208 [0x39c1a7d8]>{contents = "PreventUserIdleSystemSleep"}
+	6 : <CFString 0x36470768 [0x39c1a7d8]>{contents = "AssertionOnBehalfOfPID"} = <CFNumber 0x156394b0 [0x39c1a7d8]>{value = +2889, type = kCFNumberSInt64Type}
+	7 : <CFString 0x156393d0 [0x39c1a7d8]>{contents = "GlobalUniqueID"} = <CFNumber 0x156394c0 [0x39c1a7d8]>{value = +662945382113270, type = kCFNumberSInt64Type}
+	9 : <CFString 0x156393f0 [0x39c1a7d8]>{contents = "AssertionId"} = <CFNumber 0x156394d0 [0x39c1a7d8]>{value = +40950, type = kCFNumberSInt64Type}
+	10 : <CFString 0x36479eb8 [0x39c1a7d8]>{contents = "AssertType"} = <CFString 0x36475328 [0x39c1a7d8]>{contents = "NoIdleSleepAssertion"}
+	12 : <CFString 0x15639410 [0x39c1a7d8]>{contents = "AssertStartWhen"} = 2026-11-27 08:00:00 +0000
+}
+
+)}
+}
+query=0x0
+{"schema_version":2,"read_time_unix_s":1795783054,"driver_update_time_raw":1795783053,"driver_snapshot_age_s":1,"battery_data_soc_percent":34,"raw_capacity_percent":33.32928606,"reported_capacity_percent":35,"absolute_capacity_raw":3366,"raw_current_capacity_mah":2745,"raw_max_capacity_mah":8236,"current_capacity_mah":2905,"max_capacity_mah":8300,"iops_remaining_percent":35,"iops_internal_percent":35,"charge_percent":35,"iops_return_code":0,"iops_minus_reported_pp":0,"display_minus_raw_pp":1.670713939,"health_percent":71.79930796,"temperature_c":39.8,"voltage_mv":3734,"instant_current_ma":-374,"is_charging":true,"external_connected":true,"external_charge_capable":true,"fully_charged":false,"snapshot_sequence":"single","charge_source":"IOPSGetPercentRemaining"}

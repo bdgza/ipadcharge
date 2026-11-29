@@ -1,0 +1,82 @@
+Unexpected owned assertion; control stopped (enabled=0, assertion held=0)
+2286121880 1795818136 0 0 Unexpected owned assertion; control stopped
+40 65 30 2286121880
+1795811950 create id=33024 result=0x00000000
+1795812025 release id=33024 result=0x00000000
+1795812025 create id=33025 result=0x00000000
+1795812101 release id=33025 result=0x00000000
+1795812101 create id=33036 result=0x00000000
+1795812176 release id=33036 result=0x00000000
+1795812176 create id=33039 result=0x00000000
+1795812251 release id=33039 result=0x00000000
+1795812252 create id=33042 result=0x00000000
+1795812327 release id=33042 result=0x00000000
+1795812327 create id=33043 result=0x00000000
+1795812402 release id=33043 result=0x00000000
+1795812402 create id=33046 result=0x00000000
+1795812478 release id=33046 result=0x00000000
+1795812478 create id=33052 result=0x00000000
+1795812553 release id=33052 result=0x00000000
+1795812553 create id=33053 result=0x00000000
+1795812628 release id=33053 result=0x00000000
+1795812628 create id=33054 result=0x00000000
+1795812704 release id=33054 result=0x00000000
+1795812704 create id=33067 result=0x00000000
+1795812779 release id=33067 result=0x00000000
+1795812779 create id=33068 result=0x00000000
+1795812855 release id=33068 result=0x00000000
+1795812855 create id=33069 result=0x00000000
+1795812930 release id=33069 result=0x00000000
+1795812930 create id=33072 result=0x00000000
+1795813006 release id=33072 result=0x00000000
+1795813006 create id=33073 result=0x00000000
+1795813082 release id=33073 result=0x00000000
+1795813082 create id=33074 result=0x00000000
+1795813157 release id=33074 result=0x00000000
+1795813157 create id=33079 result=0x00000000
+1795813233 release id=33079 result=0x00000000
+1795813233 Unexpected owned assertion; control stopped id=33079 result=0x00000000
+System-wide assertion levels (20 types)
+DisplayWake  0
+PreventDiskIdle  0
+ChargeInhibit  0
+InteractivePushServiceTask  0
+DisableInflow  0
+CPUBoundAssertion  0
+EnableIdleSleep  1
+PreventSystemSleep  0
+ExternalMedia  0
+SystemIsActive  0
+ApplePushServiceTask  0
+UserIsActive  0
+PreventUserIdleDisplaySleep  0
+PreventUserIdleSystemSleep  1
+BackgroundTask  0
+InternalPreventSleep  0
+NetworkClientActive  0
+AwakeOnReservePower  0
+DisableLowPowerBatteryWarnings  0
+InternalPreventDisplaySleep  0
+<CFBasicHash 0x16d11d40 [0x39c1a7d8]>{type = immutable dict, count = 1,
+entries =>
+	1 : <CFNumber 0x16d12330 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type} = <CFArray 0x16d12310 [0x39c1a7d8]>{type = immutable, count = 1, values = (
+	0 : <CFBasicHash 0x16d12260 [0x39c1a7d8]>{type = immutable dict, count = 10,
+entries =>
+	0 : <CFString 0x364766d8 [0x39c1a7d8]>{contents = "AssertName"} = <CFString 0x16d11f90 [0x39c1a7d8]>{contents = "SpringBoard:2889:2889-962969F8-D6ED-4C75-8B81-73FC9609DC1E [FBSystemApp] [0x14d55cc0]"}
+	1 : <CFString 0x16d11ed0 [0x39c1a7d8]>{contents = "AssertPID"} = <CFNumber 0x16d11ff0 [0x39c1a7d8]>{value = +64, type = kCFNumberSInt64Type}
+	2 : <CFString 0x3647d558 [0x39c1a7d8]>{contents = "AssertLevel"} = <CFNumber 0x16d12000 [0x39c1a7d8]>{value = +255, type = kCFNumberSInt64Type}
+	3 : <CFString 0x16d11ef0 [0x39c1a7d8]>{contents = "Process Name"} = <CFString 0x36470cc8 [0x39c1a7d8]>{contents = "assertiond"}
+	4 : <CFString 0x16d11f10 [0x39c1a7d8]>{contents = "AssertionTrueType"} = <CFString 0x3647e208 [0x39c1a7d8]>{contents = "PreventUserIdleSystemSleep"}
+	6 : <CFString 0x36470768 [0x39c1a7d8]>{contents = "AssertionOnBehalfOfPID"} = <CFNumber 0x16d12010 [0x39c1a7d8]>{value = +2889, type = kCFNumberSInt64Type}
+	7 : <CFString 0x16d11f30 [0x39c1a7d8]>{contents = "GlobalUniqueID"} = <CFNumber 0x16d12020 [0x39c1a7d8]>{value = +880635799503366, type = kCFNumberSInt64Type}
+	9 : <CFString 0x16d11f50 [0x39c1a7d8]>{contents = "AssertionId"} = <CFNumber 0x16d12030 [0x39c1a7d8]>{value = +33286, type = kCFNumberSInt64Type}
+	10 : <CFString 0x36479eb8 [0x39c1a7d8]>{contents = "AssertType"} = <CFString 0x36475328 [0x39c1a7d8]>{contents = "NoIdleSleepAssertion"}
+	12 : <CFString 0x16d11f70 [0x39c1a7d8]>{contents = "AssertStartWhen"} = 2026-11-27 22:20:01 +0000
+}
+
+)}
+}
+query=0x0
+ 4995 /usr/local/libexec/ipadcharged
+ 5902 sh -c /usr/local/bin/ipadchargectl status; cat /var/run/ipadcharge/status; cat /var/mobile/Library/iPadCharge/config; tail -35 /var/run/ipadcharge/events.log; /usr/local/bin/ipadcharge assertions; /var/root/ipad-assertions-readonly 2>&1; ps -axww -o pid=,command= | grep ipadcharged
+ 5910 grep ipadcharged

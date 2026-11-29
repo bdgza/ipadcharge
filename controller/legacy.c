@@ -14,3 +14,9 @@ int memcmp(const void *a,const void *b,size_t n){
     while(n--){if(*x!=*y)return *x-*y;++x;++y;}
     return 0;
 }
+void *memcpy(void *dst,const void *src,size_t count){
+    volatile unsigned char *d=dst;
+    const unsigned char *s=src;
+    while(count--)*d++=*s++;
+    return dst;
+}

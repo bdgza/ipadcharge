@@ -1,0 +1,26 @@
+build/ipadcharged: Mach-O executable arm_v7
+build/ipadcharged:
+	/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation (compatibility version 150.0.0, current version 1349.7.0)
+	/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit (compatibility version 1.0.0, current version 275.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1238.60.2)
+build/ipadcharged:
+(__TEXT,__text) section
+_main:
+00008000	e92d40f0	push	{r4, r5, r6, r7, lr}
+00008004	e28d700c	add	r7, sp, #12
+00008008	e92d0d00	push	{r8, r10, r11}
+build/gui/iPadCharge: Mach-O executable arm_v7
+build/gui/iPadCharge:
+	/System/Library/Frameworks/UIKit.framework/UIKit (compatibility version 1.0.0, current version 3600.9.1)
+	/System/Library/Frameworks/Foundation.framework/Foundation (compatibility version 300.0.0, current version 1350.0.0)
+	/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics (compatibility version 64.0.0, current version 1070.22.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation (compatibility version 150.0.0, current version 1349.7.0)
+	/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit (compatibility version 1.0.0, current version 275.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1238.60.2)
+build/gui/iPadCharge:
+(__TEXT,__text) section
+_main:
+0000b794	e92d40f0	push	{r4, r5, r6, r7, lr}
+0000b798	e28d700c	add	r7, sp, #12
+0000b79c	e52d8004	str	r8, [sp, #-0x4]!

@@ -1,0 +1,5 @@
+/var/root/ipadcharge-empty-fix.Y9rN2S
+Preference saved
+Management disabled; Warning: no charge; check adapter/load/temperature (enabled=0, assertion held=0)
+query=0x0
+ChargeInhibit  0
