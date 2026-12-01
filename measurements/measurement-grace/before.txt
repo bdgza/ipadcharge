@@ -1,0 +1,15 @@
+Unreliable battery measurement (enabled=0, assertion held=0)
+Lower 40%, upper 65%, interval 30 seconds
+{"schema_version":2,"read_time_unix_s":1796132627,"driver_update_time_raw":1796132615,"driver_snapshot_age_s":12,"battery_data_soc_percent":100,"raw_capacity_percent":null,"reported_capacity_percent":100,"absolute_capacity_raw":9283,"raw_current_capacity_mah":8644,"raw_max_capacity_mah":8442,"current_capacity_mah":8500,"max_capacity_mah":8500,"iops_remaining_percent":100,"iops_internal_percent":100,"charge_percent":100,"iops_return_code":0,"iops_minus_reported_pp":0,"display_minus_raw_pp":null,"health_percent":73.52941176,"temperature_c":30.9,"voltage_mv":4187,"instant_current_ma":445,"is_charging":true,"external_connected":true,"external_charge_capable":true,"fully_charged":false,"snapshot_sequence":"single","charge_source":"IOPSGetPercentRemaining"}
+1796072372 release id=35528 result=0x00000000
+1796072372 precreate-owned id=0 result=0x00000000
+1796072372 create id=35529 result=0x00000000
+1796072652 release id=35529 result=0x00000000
+1796072652 inventory-empty id=0 result=0x00000000
+1796072652 precreate-owned id=0 result=0x00000000
+1796072652 create id=35565 result=0x00000000
+1796073799 release id=35565 result=0x00000000
+1796073799 precreate-owned id=0 result=0x00000000
+1796073799 create id=35637 result=0x00000000
+1796074997 release id=35637 result=0x00000000
+1796074997 Unreliable battery measurement id=35637 result=0x00000000

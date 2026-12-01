@@ -62,10 +62,10 @@ class NativeController(unittest.TestCase):
                 sample(68,0);wait('disconnected')
                 sample(55);wait('Charging observation unavailable')
                 cli('high','55');wait('held=1')
-                sample(55,age=80);wait('Unreliable');self.assertFalse((work/'held').exists())
+                sample(55,age=80);wait('measurement rejected');self.assertTrue((work/'held').exists())
                 for percent, reported in [(70,55),(-1,-1)]:
                     cli('disable');wait('disabled')
-                    sample(percent,reported=reported);cli('enable');wait('Unreliable')
+                    sample(percent,reported=reported);cli('enable');wait('measurement rejected')
                 cli('restore');wait('disabled')
                 sample(70);(work/'create-error').touch();cli('enable');wait('creation failed')
                 (work/'create-error').unlink()

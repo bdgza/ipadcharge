@@ -1,0 +1,4 @@
+/var/root/ipadcharge-grace-fix.aBQALe
+Preference saved
+Management disabled; Charging observed (+420 mA) (enabled=0, assertion held=0)
+ChargeInhibit  0

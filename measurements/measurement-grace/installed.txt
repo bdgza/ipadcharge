@@ -1,0 +1,5 @@
+Management disabled; Charging observed (+409 mA) (enabled=0, assertion held=0)
+Lower 40%, upper 65%, interval 30 seconds
+ChargeInhibit  0
+4131281834 54320 /usr/local/libexec/ipadcharged
+4131281834 54320 /var/root/ipadcharge-grace-fix.aBQALe/iPadCharge-install/ipadcharged

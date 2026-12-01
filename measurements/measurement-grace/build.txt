@@ -1,0 +1,2 @@
+xcrun --sdk iphoneos clang -std=c11 -Wall -Wextra -Wshadow -Wstrict-prototypes -Iinclude -O2 -arch armv7 -marm -miphoneos-version-min=10.0 -isysroot "/Users/bdegroot/Developer/SDKs/iPhoneOS10.3.sdk" -Wl,-segalign,4000 controller/main.c controller/legacy.c controller/shared.c src/registry.c src/battery.c src/power_sources.c build/CoreFoundation.tbd build/IOKit.tbd -Lbuild -o build/ipadcharged
+python3 packaging/bundle.py

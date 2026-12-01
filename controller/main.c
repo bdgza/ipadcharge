@@ -66,6 +66,24 @@ static void event(const char *action,uint32_t id,int rc){
     if(f){fprintf(f,"%ld %s id=%u result=0x%08x\n",(long)time(NULL),action,id,(unsigned)rc);fclose(f);}
 }
 
+/* A whole-percent plateau is valid. Driver age bounds reused snapshots. */
+static const char *measurement_rejection(const RegistrySample *r,const Battery *b){
+    double age=r->read_time-b->update_time;
+    if(b->external!=READING_YES)return "measurement rejected: external power unknown";
+    if(!isfinite(b->display_percent))return "measurement rejected: display percentage missing";
+    if(!isfinite(b->update_time))return "measurement rejected: driver time missing";
+    if(age<0)return "measurement rejected: driver time in future";
+    if(age>60)return "measurement rejected: driver snapshot older than 60 seconds";
+    if(!strcmp(b->snapshot_sequence,"regressed"))return "measurement rejected: driver time regressed";
+    if(isfinite(r->iops_remaining) && isfinite(b->reported_percent) &&
+       fabs(r->iops_remaining-b->reported_percent)>1)
+        return "measurement rejected: IOPS and reported percentage disagree";
+    return NULL;
+}
+static bool monitoring_expired(double now,double last_good){
+    return now-last_good>=600;
+}
+
 static volatile sig_atomic_t quitting;
 static void stop(int sig){ (void)sig; quitting=1; }
 int main(void){
@@ -92,7 +110,9 @@ int main(void){
     uint32_t id=0;
     bool held=false,failed=false,renewing=false;
     unsigned retry=0;
-    double clear_wait=0;
+    double clear_wait=0,last_good=monotime();
+    bool measurement_bad=false;
+    const char *measurement_warning="Measurement unavailable; retrying";
     while(!quitting){
         Config c;
         int invalid=config_read(&c);
@@ -102,6 +122,7 @@ int main(void){
             int remaining=owned_count(by_process,release);
             if(remaining==0){
                 held=false;failed=false;renewing=false;s.session=retry;retry=0;next=0;
+                last_good=monotime();measurement_bad=false;
                 event("cleanup-confirmed",0,0);
             }
         }
@@ -114,19 +135,40 @@ int main(void){
         else if(!enabled){want=false;msg="Management disabled";}
         else if(failed){want=false;msg=s.message;}
         else if(!create || !release || !props || !by_process){failed=true;msg="Assertion API unavailable";}
-        else if(now>=next || memcmp(&last,&c,sizeof c) || (held && now>=deadline)){
+        else if(now>=next || memcmp(&last,&c,sizeof c)){
             RegistrySample r={0}; Battery b;
-            if(read_registry(&r)){failed=true;msg="Battery read failed";}
+            const char *reason=NULL;
+            double candidate=previous;
+            if(read_registry(&r))reason="measurement rejected: registry read failed";
             else{
-                decode_battery(&r,&b,&previous);CFRelease(r.properties);
-                double age=r.read_time-b.update_time;
-                if(b.external==READING_NO){want=false;msg="Power disconnected";}
-                else if(b.external!=READING_YES || !isfinite(b.display_percent) || !(age>=0 && age<=45)
-                        || !strcmp(b.snapshot_sequence,"regressed") || fabs(r.iops_remaining-b.reported_percent)>1){
-                    failed=true;msg="Unreliable battery measurement";
-                }else{want=want_hold(held,b.display_percent,c);msg=want?"Inhibition requested":"Normal charging requested";}
+                decode_battery(&r,&b,&candidate);CFRelease(r.properties);
+                if(b.external==READING_NO){
+                    want=false;measurement_bad=false;msg="Power disconnected";
+                    last_good=now;
+                }else{
+                    reason=measurement_rejection(&r,&b);
+                    if(!reason){
+                        previous=candidate;
+                        last_good=now-(r.read_time-b.update_time);
+                        measurement_bad=false;
+                        want=want_hold(held || renewing,b.display_percent,c);
+                        msg=want?"Inhibition requested":"Normal charging requested";
+                    }
+                }
+            }
+            if(reason){
+                event(reason,0,0);
+                measurement_bad=true;measurement_warning=reason;msg=reason;
             }
             next=now+c.interval;
+        }
+        /* Measurement loss is recoverable. Assertion faults still latch separately. */
+        if(enabled && !failed && measurement_bad){
+            msg=measurement_warning;
+            if(monitoring_expired(now,last_good)){
+                want=false;renewing=false;
+                msg="Monitoring lost; inhibition released; retrying";
+            }
         }
         if(!want || failed || invalid)renewing=false;
         if(held && (!want || failed || invalid || now>=deadline)){
@@ -190,7 +232,7 @@ int main(void){
             }
             observe_next=now+5;
         }
-        if(!held && !failed && !renewing)msg=observation;
+        if(!held && !failed && !renewing && !measurement_bad)msg=observation;
         char disabled[128];
         if(!enabled && !held && !failed){
             snprintf(disabled,sizeof disabled,"Management disabled; %.95s",observation);
